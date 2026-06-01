@@ -1,0 +1,5341 @@
+{
+  "trainedAt": "2026-06-01T11:24:04.274Z",
+  "algorithm": "Linear Regression",
+  "target": "price",
+  "labelTransform": "natural log",
+  "datasetPath": "C:\\Users\\hp\\Downloads\\archive\\realtor-data.zip.csv",
+  "featureConfig": {
+    "numeric": [
+      "houseSize",
+      "bed",
+      "bath",
+      "acreLot"
+    ],
+    "states": [
+      "Florida",
+      "California",
+      "Texas",
+      "New York",
+      "North Carolina",
+      "Illinois",
+      "Georgia",
+      "Pennsylvania",
+      "Arizona",
+      "Washington",
+      "Virginia",
+      "Ohio",
+      "New Jersey",
+      "Minnesota",
+      "Missouri",
+      "Michigan",
+      "Wisconsin",
+      "Tennessee"
+    ],
+    "cities": [
+      "Houston",
+      "Chicago",
+      "Jacksonville",
+      "Miami",
+      "New York City",
+      "Philadelphia",
+      "Tucson",
+      "Los Angeles",
+      "Dallas",
+      "Richmond",
+      "Phoenix",
+      "San Antonio",
+      "Atlanta",
+      "Lehigh Acres",
+      "Washington",
+      "Charlotte",
+      "San Diego",
+      "Tampa",
+      "Port Charlotte",
+      "Baltimore",
+      "Saint Louis",
+      "Portland",
+      "Fort Worth",
+      "Cape Coral",
+      "Orlando",
+      "Cleveland",
+      "Sacramento",
+      "Seattle",
+      "Naples",
+      "San Jose"
+    ],
+    "statuses": [
+      "for_sale",
+      "sold",
+      "ready_to_build"
+    ]
+  },
+  "featureNames": [
+    "house size (sq ft)",
+    "bedrooms",
+    "bathrooms",
+    "lot size (log acres)",
+    "state: Florida",
+    "state: California",
+    "state: Texas",
+    "state: New York",
+    "state: North Carolina",
+    "state: Illinois",
+    "state: Georgia",
+    "state: Pennsylvania",
+    "state: Arizona",
+    "state: Washington",
+    "state: Virginia",
+    "state: Ohio",
+    "state: New Jersey",
+    "state: Minnesota",
+    "state: Missouri",
+    "state: Michigan",
+    "state: Wisconsin",
+    "state: Tennessee",
+    "city: Houston",
+    "city: Chicago",
+    "city: Jacksonville",
+    "city: Miami",
+    "city: New York City",
+    "city: Philadelphia",
+    "city: Tucson",
+    "city: Los Angeles",
+    "city: Dallas",
+    "city: Richmond",
+    "city: Phoenix",
+    "city: San Antonio",
+    "city: Atlanta",
+    "city: Lehigh Acres",
+    "city: Washington",
+    "city: Charlotte",
+    "city: San Diego",
+    "city: Tampa",
+    "city: Port Charlotte",
+    "city: Baltimore",
+    "city: Saint Louis",
+    "city: Portland",
+    "city: Fort Worth",
+    "city: Cape Coral",
+    "city: Orlando",
+    "city: Cleveland",
+    "city: Sacramento",
+    "city: Seattle",
+    "city: Naples",
+    "city: San Jose",
+    "status: for_sale",
+    "status: sold",
+    "status: ready_to_build"
+  ],
+  "scaler": {
+    "means": [
+      1905.7502883173797,
+      3.1877811094452775,
+      2.3420309076231116,
+      0.5632124129485115,
+      0.11062737861838312,
+      0.10073809249221544,
+      0.09338599930803829,
+      0.045179333410217966,
+      0.03860569715142429,
+      0.03849037019951563,
+      0.03805789412985815,
+      0.035982008995502246,
+      0.03162841656095029,
+      0.0313689309191558,
+      0.029696690116480223,
+      0.026928843270672357,
+      0.022863568215892055,
+      0.020730019605581823,
+      0.020614692653673165,
+      0.019692077038403876,
+      0.019432591396609387,
+      0.01940375965863222,
+      0.011965171260523584,
+      0.007698074039903125,
+      0.005852842809364548,
+      0.004728405028255103,
+      0.004699573290277938,
+      0.004526582862414946,
+      0.004295928958597624,
+      0.0040941067927574674,
+      0.0040364433168031365,
+      0.003978779840848806,
+      0.0038057894129858148,
+      0.003719294199054319,
+      0.0036904624610771537,
+      0.0035751355091684926,
+      0.0035751355091684926,
+      0.0033444816053511705,
+      0.0033156498673740055,
+      0.0032291546534425094,
+      0.003142659439511014,
+      0.0030849959635566833,
+      0.003056164225579518,
+      0.003056164225579518,
+      0.0029696690116480223,
+      0.0029408372736708568,
+      0.0027966785837850307,
+      0.002652519893899204,
+      0.002623688155922039,
+      0.002623688155922039,
+      0.0025948564179448736,
+      0.0025660246799677085,
+      0.618815592203898,
+      0.3697670395571445,
+      0.011417368238957445
+    ],
+    "stds": [
+      779.6255836390918,
+      0.963211278406399,
+      0.9128575693708928,
+      0.8680389606203923,
+      0.313716103278638,
+      0.30102950179552823,
+      0.29102214035916546,
+      0.20776667918794356,
+      0.19272812207060505,
+      0.1924517948458581,
+      0.19141139611383953,
+      0.18632266572296274,
+      0.1750910950470553,
+      0.17439539222730138,
+      0.16983412039567528,
+      0.16196454059071286,
+      0.14956489294715783,
+      0.1425802147238957,
+      0.1421919788118509,
+      0.13904362940567772,
+      0.13814411868119653,
+      0.1380437811265395,
+      0.1088615527870013,
+      0.08756509255380927,
+      0.07646841686860982,
+      0.06881045670626691,
+      0.06860261685349284,
+      0.06734184915772129,
+      0.06562244807197357,
+      0.06407945708496875,
+      0.06363161305616129,
+      0.06318054201892224,
+      0.061807257809326416,
+      0.061108860140671746,
+      0.060874253062196286,
+      0.059926502094125984,
+      0.05992650209412592,
+      0.05798385797893524,
+      0.05773636697359065,
+      0.05698735782297357,
+      0.05622823907198785,
+      0.055716339627084555,
+      0.055458595580681974,
+      0.05545859558068378,
+      0.05467798291438613,
+      0.05441525969595581,
+      0.05308190756427509,
+      0.05171378704066414,
+      0.05143574782542595,
+      0.05143574782541931,
+      0.05115618121101172,
+      0.05087506201752512,
+      0.4857074086188384,
+      0.4827713824909269,
+      0.1063759544231672
+    ]
+  },
+  "weights": [
+    12.544001921556902,
+    0.17240831568133075,
+    -0.040375068313063284,
+    0.3484040913546447,
+    0.06699409098249044,
+    0.033175028214029734,
+    0.24421784517993336,
+    0.008783570785800872,
+    0.07396728442222,
+    -0.061603119815110255,
+    -0.041966970963060866,
+    -0.03793015780493762,
+    -0.03183650096006888,
+    0.03349347155934474,
+    0.10015864456853066,
+    0.0025081206768745026,
+    -0.04952829795483224,
+    0.06699737955536281,
+    0.0037400524197242486,
+    -0.037289826468311,
+    -0.05667416748464622,
+    -0.03222379426342726,
+    -0.036338837224079754,
+    0.0053807773096758785,
+    0.054184241098112366,
+    -0.0013265397314775138,
+    0.04882377739644042,
+    0.09190454127944571,
+    0.03193160161321846,
+    0.006330468536800151,
+    0.02515490266637432,
+    0.010350201611296787,
+    0.0067610094239676025,
+    0.028940798537942226,
+    0.0048817112512630646,
+    0.0319131034699168,
+    -0.09966531266275278,
+    0.05030007530187046,
+    0.03167016588554832,
+    0.026029959818850763,
+    0.023848473581309062,
+    -0.07794859464554843,
+    -0.018848195080823055,
+    -0.0018033628254347466,
+    0.04613948756897202,
+    0.009809976295081789,
+    -0.00460010505105079,
+    0.009629249341936682,
+    -0.010207293231601048,
+    -0.0027657209618813837,
+    0.03658283283832073,
+    0.023468192550308953,
+    0.03510016049300259,
+    -0.04631507753071953,
+    0.03110055198533644,
+    0.07032716461793899
+  ],
+  "metrics": {
+    "mae": 215369.10725406528,
+    "rmse": 411572.92081133754
+  },
+  "preprocessing": {
+    "initialCount": 45000,
+    "afterMissingTargetDrop": 44955,
+    "finalCount": 43355,
+    "outliersRemoved": 1600,
+    "missingBefore": {
+      "price": 40,
+      "bed": 9707,
+      "bath": 10327,
+      "acre_lot": 6551,
+      "house_size": 11468,
+      "city": 42,
+      "state": 0
+    },
+    "imputation": {
+      "medians": {
+        "bed": 3,
+        "bath": 2,
+        "acreLot": 0.26,
+        "houseSize": 1760
+      },
+      "common": {
+        "status": "for_sale",
+        "city": "Houston",
+        "state": "Florida"
+      }
+    },
+    "outlierBounds": {
+      "priceLow": 10000,
+      "priceHigh": 3995000,
+      "sizeLow": 635.54,
+      "sizeHigh": 5950.05999999999
+    }
+  },
+  "charts": {
+    "areaVsPrice": [
+      {
+        "area": 4052,
+        "price": 2900000,
+        "bed": 5,
+        "city": "Irvine",
+        "state": "California"
+      },
+      {
+        "area": 1870,
+        "price": 386325,
+        "bed": 4,
+        "city": "Ruskin",
+        "state": "Florida"
+      },
+      {
+        "area": 720,
+        "price": 69900,
+        "bed": 3,
+        "city": "West Chazy",
+        "state": "New York"
+      },
+      {
+        "area": 2080,
+        "price": 364000,
+        "bed": 3,
+        "city": "Rocky Point",
+        "state": "North Carolina"
+      },
+      {
+        "area": 1260,
+        "price": 209500,
+        "bed": 3,
+        "city": "Lexington",
+        "state": "Kentucky"
+      },
+      {
+        "area": 1212,
+        "price": 37900,
+        "bed": 2,
+        "city": "Kenton",
+        "state": "Ohio"
+      },
+      {
+        "area": 2247,
+        "price": 436890,
+        "bed": 4,
+        "city": "Lehi",
+        "state": "Utah"
+      },
+      {
+        "area": 1558,
+        "price": 255000,
+        "bed": 4,
+        "city": "Katy",
+        "state": "Texas"
+      },
+      {
+        "area": 3770,
+        "price": 750000,
+        "bed": 4,
+        "city": "Glen Ellyn",
+        "state": "Illinois"
+      },
+      {
+        "area": 1708,
+        "price": 384875,
+        "bed": 3,
+        "city": "Lewisville",
+        "state": "Texas"
+      },
+      {
+        "area": 1659,
+        "price": 78000,
+        "bed": 2,
+        "city": "Wichita",
+        "state": "Kansas"
+      },
+      {
+        "area": 1400,
+        "price": 149900,
+        "bed": 4,
+        "city": "Philadelphia",
+        "state": "Pennsylvania"
+      },
+      {
+        "area": 3069,
+        "price": 529900,
+        "bed": 4,
+        "city": "Surprise",
+        "state": "Arizona"
+      },
+      {
+        "area": 1260,
+        "price": 319900,
+        "bed": 3,
+        "city": "Addison",
+        "state": "Illinois"
+      },
+      {
+        "area": 1846,
+        "price": 320000,
+        "bed": 3,
+        "city": "Baton Rouge",
+        "state": "Louisiana"
+      },
+      {
+        "area": 1247,
+        "price": 585000,
+        "bed": 3,
+        "city": "Lafayette",
+        "state": "Colorado"
+      },
+      {
+        "area": 810,
+        "price": 300000,
+        "bed": 2,
+        "city": "Phoenix",
+        "state": "Arizona"
+      },
+      {
+        "area": 864,
+        "price": 700000,
+        "bed": 2,
+        "city": "San Jose",
+        "state": "California"
+      },
+      {
+        "area": 3642,
+        "price": 1300511,
+        "bed": 4,
+        "city": "Eagle",
+        "state": "Idaho"
+      },
+      {
+        "area": 1760,
+        "price": 485000,
+        "bed": 3,
+        "city": "Elberta",
+        "state": "Alabama"
+      },
+      {
+        "area": 1760,
+        "price": 285000,
+        "bed": 1,
+        "city": "Chicago",
+        "state": "Illinois"
+      },
+      {
+        "area": 1760,
+        "price": 175000,
+        "bed": 2,
+        "city": "New Brunswick",
+        "state": "New Jersey"
+      },
+      {
+        "area": 1882,
+        "price": 258191,
+        "bed": 3,
+        "city": "Southaven",
+        "state": "Mississippi"
+      },
+      {
+        "area": 1760,
+        "price": 160000,
+        "bed": 3,
+        "city": "Clinton",
+        "state": "South Carolina"
+      },
+      {
+        "area": 1101,
+        "price": 579999,
+        "bed": 2,
+        "city": "Hayward",
+        "state": "California"
+      },
+      {
+        "area": 1760,
+        "price": 179000,
+        "bed": 3,
+        "city": "Payson",
+        "state": "Arizona"
+      },
+      {
+        "area": 2117,
+        "price": 750000,
+        "bed": 3,
+        "city": "Grass Valley",
+        "state": "California"
+      },
+      {
+        "area": 1080,
+        "price": 75000,
+        "bed": 4,
+        "city": "Manati",
+        "state": "Puerto Rico"
+      },
+      {
+        "area": 1760,
+        "price": 92900,
+        "bed": 2,
+        "city": "Wimauma",
+        "state": "Florida"
+      },
+      {
+        "area": 1035,
+        "price": 107000,
+        "bed": 2,
+        "city": "Goodman",
+        "state": "Missouri"
+      },
+      {
+        "area": 4379,
+        "price": 1750000,
+        "bed": 5,
+        "city": "Glendale",
+        "state": "Arizona"
+      },
+      {
+        "area": 1760,
+        "price": 92500,
+        "bed": 3,
+        "city": "Sunset",
+        "state": "South Carolina"
+      },
+      {
+        "area": 1716,
+        "price": 67900,
+        "bed": 3,
+        "city": "Lake View",
+        "state": "Iowa"
+      },
+      {
+        "area": 1760,
+        "price": 259000,
+        "bed": 2,
+        "city": "Graham",
+        "state": "Alabama"
+      },
+      {
+        "area": 1320,
+        "price": 269900,
+        "bed": 4,
+        "city": "Palm Bay",
+        "state": "Florida"
+      },
+      {
+        "area": 1760,
+        "price": 55000,
+        "bed": 3,
+        "city": "Statesville",
+        "state": "North Carolina"
+      },
+      {
+        "area": 1602,
+        "price": 224900,
+        "bed": 4,
+        "city": "Atlanta",
+        "state": "Georgia"
+      },
+      {
+        "area": 1710,
+        "price": 319999,
+        "bed": 3,
+        "city": "Casa Grande",
+        "state": "Arizona"
+      },
+      {
+        "area": 1000,
+        "price": 134900,
+        "bed": 2,
+        "city": "Schaumburg",
+        "state": "Illinois"
+      },
+      {
+        "area": 1760,
+        "price": 320000,
+        "bed": 3,
+        "city": "San Marcos",
+        "state": "California"
+      },
+      {
+        "area": 1192,
+        "price": 132900,
+        "bed": 3,
+        "city": "Paulding",
+        "state": "Ohio"
+      },
+      {
+        "area": 1750,
+        "price": 130000,
+        "bed": 4,
+        "city": "Haysville",
+        "state": "Kansas"
+      },
+      {
+        "area": 1096,
+        "price": 60000,
+        "bed": 3,
+        "city": "Pensacola",
+        "state": "Florida"
+      },
+      {
+        "area": 1760,
+        "price": 1650000,
+        "bed": 3,
+        "city": "Carmel",
+        "state": "Indiana"
+      },
+      {
+        "area": 1854,
+        "price": 525000,
+        "bed": 4,
+        "city": "Libertyville",
+        "state": "Illinois"
+      },
+      {
+        "area": 1760,
+        "price": 245000,
+        "bed": 3,
+        "city": "Springfield",
+        "state": "Oregon"
+      },
+      {
+        "area": 1416,
+        "price": 850000,
+        "bed": 3,
+        "city": "San Pedro",
+        "state": "California"
+      },
+      {
+        "area": 1808,
+        "price": 184000,
+        "bed": 3,
+        "city": "Parma Heights",
+        "state": "Ohio"
+      },
+      {
+        "area": 2062,
+        "price": 874900,
+        "bed": 3,
+        "city": "Cape Coral",
+        "state": "Florida"
+      },
+      {
+        "area": 2168,
+        "price": 529000,
+        "bed": 4,
+        "city": "Princeton",
+        "state": "Texas"
+      },
+      {
+        "area": 1760,
+        "price": 339900,
+        "bed": 3,
+        "city": "Shorewood",
+        "state": "Wisconsin"
+      },
+      {
+        "area": 3278,
+        "price": 575500,
+        "bed": 5,
+        "city": "Duluth",
+        "state": "Minnesota"
+      },
+      {
+        "area": 758,
+        "price": 350000,
+        "bed": 1,
+        "city": "San Leandro",
+        "state": "California"
+      },
+      {
+        "area": 1760,
+        "price": 139900,
+        "bed": 3,
+        "city": "Scottdale",
+        "state": "Pennsylvania"
+      },
+      {
+        "area": 2175,
+        "price": 2800000,
+        "bed": 4,
+        "city": "Wimberley",
+        "state": "Texas"
+      },
+      {
+        "area": 998,
+        "price": 125000,
+        "bed": 2,
+        "city": "Lynn Haven",
+        "state": "Florida"
+      },
+      {
+        "area": 1760,
+        "price": 10000,
+        "bed": 3,
+        "city": "Interlachen",
+        "state": "Florida"
+      },
+      {
+        "area": 2170,
+        "price": 159000,
+        "bed": 3,
+        "city": "Boardman",
+        "state": "Ohio"
+      },
+      {
+        "area": 2344,
+        "price": 515000,
+        "bed": 3,
+        "city": "Fuquay Varina",
+        "state": "North Carolina"
+      },
+      {
+        "area": 1759,
+        "price": 389000,
+        "bed": 3,
+        "city": "Clermont",
+        "state": "Florida"
+      },
+      {
+        "area": 2400,
+        "price": 155000,
+        "bed": 4,
+        "city": "New Springfield",
+        "state": "Ohio"
+      },
+      {
+        "area": 2268,
+        "price": 195000,
+        "bed": 3,
+        "city": "Reidsville",
+        "state": "Georgia"
+      },
+      {
+        "area": 1967,
+        "price": 495000,
+        "bed": 3,
+        "city": "Tucson",
+        "state": "Arizona"
+      },
+      {
+        "area": 660,
+        "price": 54900,
+        "bed": 2,
+        "city": "Auburn",
+        "state": "New York"
+      },
+      {
+        "area": 1006,
+        "price": 784975,
+        "bed": 2,
+        "city": "Sarasota",
+        "state": "Florida"
+      },
+      {
+        "area": 2088,
+        "price": 599000,
+        "bed": 6,
+        "city": "Yonkers",
+        "state": "New York"
+      },
+      {
+        "area": 1370,
+        "price": 365000,
+        "bed": 3,
+        "city": "Ringwood",
+        "state": "New Jersey"
+      },
+      {
+        "area": 1760,
+        "price": 190000,
+        "bed": 3,
+        "city": "Macon",
+        "state": "Georgia"
+      },
+      {
+        "area": 1760,
+        "price": 195000,
+        "bed": 2,
+        "city": "Celina",
+        "state": "Ohio"
+      },
+      {
+        "area": 1992,
+        "price": 339315,
+        "bed": 4,
+        "city": "Vass",
+        "state": "North Carolina"
+      },
+      {
+        "area": 2925,
+        "price": 515000,
+        "bed": 4,
+        "city": "Middletown",
+        "state": "Delaware"
+      },
+      {
+        "area": 2746,
+        "price": 275000,
+        "bed": 3,
+        "city": "Perry",
+        "state": "Iowa"
+      },
+      {
+        "area": 1590,
+        "price": 260475,
+        "bed": 3,
+        "city": "Herculaneum",
+        "state": "Missouri"
+      },
+      {
+        "area": 1759,
+        "price": 268235,
+        "bed": 4,
+        "city": "Splendora",
+        "state": "Texas"
+      },
+      {
+        "area": 1283,
+        "price": 349700,
+        "bed": 3,
+        "city": "Glendale",
+        "state": "Arizona"
+      },
+      {
+        "area": 4475,
+        "price": 625000,
+        "bed": 5,
+        "city": "Pikesville",
+        "state": "Maryland"
+      },
+      {
+        "area": 1760,
+        "price": 214000,
+        "bed": 3,
+        "city": "Choctaw",
+        "state": "Oklahoma"
+      },
+      {
+        "area": 1760,
+        "price": 130000,
+        "bed": 3,
+        "city": "Aguada",
+        "state": "Puerto Rico"
+      },
+      {
+        "area": 1760,
+        "price": 258000,
+        "bed": 2,
+        "city": "Tinton Falls",
+        "state": "New Jersey"
+      },
+      {
+        "area": 2002,
+        "price": 458000,
+        "bed": 4,
+        "city": "Rocky Hill",
+        "state": "New Jersey"
+      },
+      {
+        "area": 1760,
+        "price": 124000,
+        "bed": 3,
+        "city": "Arapahoe",
+        "state": "North Carolina"
+      },
+      {
+        "area": 1760,
+        "price": 53000,
+        "bed": 3,
+        "city": "Saltillo",
+        "state": "Mississippi"
+      },
+      {
+        "area": 1242,
+        "price": 345000,
+        "bed": 2,
+        "city": "Hillsboro",
+        "state": "Oregon"
+      },
+      {
+        "area": 1534,
+        "price": 224900,
+        "bed": 3,
+        "city": "Slidell",
+        "state": "Louisiana"
+      },
+      {
+        "area": 1200,
+        "price": 749000,
+        "bed": 2,
+        "city": "Felton",
+        "state": "California"
+      },
+      {
+        "area": 650,
+        "price": 369950,
+        "bed": 5,
+        "city": "Sacramento",
+        "state": "California"
+      },
+      {
+        "area": 1760,
+        "price": 899000,
+        "bed": 3,
+        "city": "Mountain Lakes",
+        "state": "New Jersey"
+      },
+      {
+        "area": 1411,
+        "price": 119900,
+        "bed": 3,
+        "city": "Buffalo",
+        "state": "New York"
+      },
+      {
+        "area": 1666,
+        "price": 460000,
+        "bed": 3,
+        "city": "Carteret",
+        "state": "New Jersey"
+      },
+      {
+        "area": 1760,
+        "price": 85000,
+        "bed": 3,
+        "city": "Angleton",
+        "state": "Texas"
+      },
+      {
+        "area": 1760,
+        "price": 34900,
+        "bed": 3,
+        "city": "Vicksburg",
+        "state": "Mississippi"
+      },
+      {
+        "area": 1760,
+        "price": 485000,
+        "bed": 8,
+        "city": "Bridgeview",
+        "state": "Illinois"
+      },
+      {
+        "area": 1400,
+        "price": 439000,
+        "bed": 2,
+        "city": "Chicago",
+        "state": "Illinois"
+      },
+      {
+        "area": 1760,
+        "price": 735000,
+        "bed": 3,
+        "city": "Gloucester",
+        "state": "Virginia"
+      },
+      {
+        "area": 1300,
+        "price": 140000,
+        "bed": 2,
+        "city": "Fort Smith",
+        "state": "Arkansas"
+      },
+      {
+        "area": 1350,
+        "price": 275000,
+        "bed": 3,
+        "city": "Fort Worth",
+        "state": "Texas"
+      },
+      {
+        "area": 2513,
+        "price": 275000,
+        "bed": 4,
+        "city": "Oklahoma City",
+        "state": "Oklahoma"
+      },
+      {
+        "area": 2053,
+        "price": 388990,
+        "bed": 4,
+        "city": "Waukee",
+        "state": "Iowa"
+      },
+      {
+        "area": 3616,
+        "price": 569204,
+        "bed": 4,
+        "city": "Lancaster",
+        "state": "Pennsylvania"
+      },
+      {
+        "area": 1760,
+        "price": 499000,
+        "bed": 3,
+        "city": "New York",
+        "state": "New York"
+      },
+      {
+        "area": 2752,
+        "price": 699000,
+        "bed": 4,
+        "city": "Northbrook",
+        "state": "Illinois"
+      },
+      {
+        "area": 2121,
+        "price": 445000,
+        "bed": 4,
+        "city": "Buckeye",
+        "state": "Arizona"
+      },
+      {
+        "area": 4732,
+        "price": 665000,
+        "bed": 4,
+        "city": "Richmond",
+        "state": "Virginia"
+      },
+      {
+        "area": 679,
+        "price": 520000,
+        "bed": 1,
+        "city": "Miami",
+        "state": "Florida"
+      },
+      {
+        "area": 3260,
+        "price": 563175,
+        "bed": 4,
+        "city": "Moseley",
+        "state": "Virginia"
+      },
+      {
+        "area": 1760,
+        "price": 3100000,
+        "bed": 3,
+        "city": "Carson City",
+        "state": "Nevada"
+      },
+      {
+        "area": 1308,
+        "price": 459000,
+        "bed": 3,
+        "city": "Miami",
+        "state": "Florida"
+      },
+      {
+        "area": 4614,
+        "price": 1499000,
+        "bed": 6,
+        "city": "Los Angeles",
+        "state": "California"
+      },
+      {
+        "area": 1955,
+        "price": 549900,
+        "bed": 3,
+        "city": "Sequim",
+        "state": "Washington"
+      },
+      {
+        "area": 1250,
+        "price": 154500,
+        "bed": 4,
+        "city": "Rothschild",
+        "state": "Wisconsin"
+      },
+      {
+        "area": 1820,
+        "price": 365000,
+        "bed": 3,
+        "city": "Woodbridge",
+        "state": "Virginia"
+      },
+      {
+        "area": 5326,
+        "price": 165000,
+        "bed": 8,
+        "city": "Rochester",
+        "state": "New York"
+      },
+      {
+        "area": 1760,
+        "price": 875000,
+        "bed": 3,
+        "city": "Blairsville",
+        "state": "Georgia"
+      },
+      {
+        "area": 1785,
+        "price": 384320,
+        "bed": 3,
+        "city": "Los Lunas",
+        "state": "New Mexico"
+      },
+      {
+        "area": 1760,
+        "price": 255215,
+        "bed": 2,
+        "city": "Kernersville",
+        "state": "North Carolina"
+      },
+      {
+        "area": 912,
+        "price": 795000,
+        "bed": 2,
+        "city": "Oakland",
+        "state": "California"
+      },
+      {
+        "area": 1661,
+        "price": 350000,
+        "bed": 3,
+        "city": "Indian Head Park",
+        "state": "Illinois"
+      },
+      {
+        "area": 2216,
+        "price": 415000,
+        "bed": 5,
+        "city": "Spokane Valley",
+        "state": "Washington"
+      },
+      {
+        "area": 2528,
+        "price": 119900,
+        "bed": 4,
+        "city": "Henry",
+        "state": "Illinois"
+      },
+      {
+        "area": 1848,
+        "price": 419000,
+        "bed": 3,
+        "city": "Niceville",
+        "state": "Florida"
+      },
+      {
+        "area": 3424,
+        "price": 680000,
+        "bed": 4,
+        "city": "Castle Rock",
+        "state": "Colorado"
+      },
+      {
+        "area": 1760,
+        "price": 1299000,
+        "bed": 3,
+        "city": "South Padre Island",
+        "state": "Texas"
+      },
+      {
+        "area": 2564,
+        "price": 854049,
+        "bed": 3,
+        "city": "Meridian",
+        "state": "Idaho"
+      },
+      {
+        "area": 864,
+        "price": 104800,
+        "bed": 3,
+        "city": "North Tonawanda",
+        "state": "New York"
+      },
+      {
+        "area": 3289,
+        "price": 599900,
+        "bed": 4,
+        "city": "Madison",
+        "state": "Wisconsin"
+      },
+      {
+        "area": 2500,
+        "price": 790000,
+        "bed": 3,
+        "city": "Port Saint Lucie",
+        "state": "Florida"
+      },
+      {
+        "area": 1525,
+        "price": 540000,
+        "bed": 3,
+        "city": "Wrightwood",
+        "state": "California"
+      },
+      {
+        "area": 927,
+        "price": 129000,
+        "bed": 3,
+        "city": "Jerseyville",
+        "state": "Illinois"
+      },
+      {
+        "area": 1686,
+        "price": 512900,
+        "bed": 2,
+        "city": "Rio Vista",
+        "state": "California"
+      },
+      {
+        "area": 1760,
+        "price": 159000,
+        "bed": 4,
+        "city": "Centerville",
+        "state": "Georgia"
+      },
+      {
+        "area": 1760,
+        "price": 530000,
+        "bed": 5,
+        "city": "Harrison",
+        "state": "New Jersey"
+      },
+      {
+        "area": 2753,
+        "price": 665000,
+        "bed": 4,
+        "city": "Clarksburg",
+        "state": "Maryland"
+      },
+      {
+        "area": 5591,
+        "price": 1595000,
+        "bed": 7,
+        "city": "Silver Spring",
+        "state": "Maryland"
+      },
+      {
+        "area": 1760,
+        "price": 175000,
+        "bed": 3,
+        "city": "Moorefield",
+        "state": "West Virginia"
+      },
+      {
+        "area": 1136,
+        "price": 575000,
+        "bed": 1,
+        "city": "Bluffton",
+        "state": "South Carolina"
+      },
+      {
+        "area": 1760,
+        "price": 1700000,
+        "bed": 3,
+        "city": "New York City",
+        "state": "New York"
+      },
+      {
+        "area": 1618,
+        "price": 625000,
+        "bed": 2,
+        "city": "San Diego",
+        "state": "California"
+      },
+      {
+        "area": 1860,
+        "price": 299000,
+        "bed": 3,
+        "city": "Mundelein",
+        "state": "Illinois"
+      },
+      {
+        "area": 1987,
+        "price": 478000,
+        "bed": 3,
+        "city": "Houston",
+        "state": "Texas"
+      },
+      {
+        "area": 1400,
+        "price": 2300000,
+        "bed": 3,
+        "city": "Naples",
+        "state": "Florida"
+      },
+      {
+        "area": 1742,
+        "price": 447000,
+        "bed": 3,
+        "city": "Piscataway",
+        "state": "New Jersey"
+      },
+      {
+        "area": 1500,
+        "price": 475000,
+        "bed": 2,
+        "city": "Athens",
+        "state": "Georgia"
+      },
+      {
+        "area": 1325,
+        "price": 189000,
+        "bed": 3,
+        "city": "Tyler",
+        "state": "Texas"
+      },
+      {
+        "area": 1760,
+        "price": 25000,
+        "bed": 3,
+        "city": "Lake Elsinore",
+        "state": "California"
+      },
+      {
+        "area": 1760,
+        "price": 16000,
+        "bed": 3,
+        "city": "Cohutta",
+        "state": "Georgia"
+      },
+      {
+        "area": 2126,
+        "price": 279000,
+        "bed": 4,
+        "city": "Edmond",
+        "state": "Oklahoma"
+      },
+      {
+        "area": 1860,
+        "price": 379900,
+        "bed": 3,
+        "city": "Pittsfield",
+        "state": "Massachusetts"
+      },
+      {
+        "area": 1212,
+        "price": 192000,
+        "bed": 3,
+        "city": "Ocala",
+        "state": "Florida"
+      },
+      {
+        "area": 1298,
+        "price": 442000,
+        "bed": 2,
+        "city": "Sacramento",
+        "state": "California"
+      },
+      {
+        "area": 1760,
+        "price": 360000,
+        "bed": 3,
+        "city": "Itasca",
+        "state": "Texas"
+      },
+      {
+        "area": 4494,
+        "price": 630000,
+        "bed": 5,
+        "city": "Dacula",
+        "state": "Georgia"
+      },
+      {
+        "area": 1498,
+        "price": 387990,
+        "bed": 3,
+        "city": "Papillion",
+        "state": "Nebraska"
+      },
+      {
+        "area": 2191,
+        "price": 290000,
+        "bed": 3,
+        "city": "Spring",
+        "state": "Texas"
+      },
+      {
+        "area": 1128,
+        "price": 859000,
+        "bed": 2,
+        "city": "Lake Lotawana",
+        "state": "Missouri"
+      },
+      {
+        "area": 2388,
+        "price": 474900,
+        "bed": 4,
+        "city": "Warrenton",
+        "state": "Virginia"
+      },
+      {
+        "area": 2552,
+        "price": 397900,
+        "bed": 4,
+        "city": "Maryville",
+        "state": "Tennessee"
+      },
+      {
+        "area": 1452,
+        "price": 314000,
+        "bed": 2,
+        "city": "Dallas",
+        "state": "Texas"
+      },
+      {
+        "area": 5110,
+        "price": 1400000,
+        "bed": 4,
+        "city": "Sevierville",
+        "state": "Tennessee"
+      },
+      {
+        "area": 1760,
+        "price": 319000,
+        "bed": 3,
+        "city": "Cape Coral",
+        "state": "Florida"
+      },
+      {
+        "area": 1884,
+        "price": 298804,
+        "bed": 3,
+        "city": "Baltimore",
+        "state": "Maryland"
+      },
+      {
+        "area": 2300,
+        "price": 829000,
+        "bed": 4,
+        "city": "Webster",
+        "state": "New York"
+      },
+      {
+        "area": 2245,
+        "price": 325000,
+        "bed": 4,
+        "city": "Albuquerque",
+        "state": "New Mexico"
+      },
+      {
+        "area": 1760,
+        "price": 59900,
+        "bed": 3,
+        "city": "Pineville",
+        "state": "Louisiana"
+      },
+      {
+        "area": 1760,
+        "price": 94900,
+        "bed": 3,
+        "city": "Port Saint Lucie",
+        "state": "Florida"
+      },
+      {
+        "area": 1760,
+        "price": 23700,
+        "bed": 3,
+        "city": "Luray",
+        "state": "Virginia"
+      },
+      {
+        "area": 2561,
+        "price": 389900,
+        "bed": 4,
+        "city": "Bettendorf",
+        "state": "Iowa"
+      },
+      {
+        "area": 1536,
+        "price": 299900,
+        "bed": 4,
+        "city": "New Orleans",
+        "state": "Louisiana"
+      },
+      {
+        "area": 2688,
+        "price": 725000,
+        "bed": 5,
+        "city": "Springfield",
+        "state": "Virginia"
+      },
+      {
+        "area": 1896,
+        "price": 325000,
+        "bed": 5,
+        "city": "Voorhees",
+        "state": "New Jersey"
+      },
+      {
+        "area": 1760,
+        "price": 585000,
+        "bed": 5,
+        "city": "Deer Park",
+        "state": "New York"
+      },
+      {
+        "area": 1553,
+        "price": 239900,
+        "bed": 3,
+        "city": "Corpus Christi",
+        "state": "Texas"
+      },
+      {
+        "area": 1760,
+        "price": 259900,
+        "bed": 4,
+        "city": "Cross Hill",
+        "state": "South Carolina"
+      },
+      {
+        "area": 2367,
+        "price": 325000,
+        "bed": 5,
+        "city": "Cedar Rapids",
+        "state": "Iowa"
+      },
+      {
+        "area": 2058,
+        "price": 148000,
+        "bed": 5,
+        "city": "Arecibo",
+        "state": "Puerto Rico"
+      },
+      {
+        "area": 2513,
+        "price": 439000,
+        "bed": 4,
+        "city": "Lee's Summit",
+        "state": "Missouri"
+      },
+      {
+        "area": 1760,
+        "price": 85000,
+        "bed": 3,
+        "city": "Groveland",
+        "state": "Florida"
+      },
+      {
+        "area": 2171,
+        "price": 583000,
+        "bed": 3,
+        "city": "Ridgefield",
+        "state": "Washington"
+      },
+      {
+        "area": 1760,
+        "price": 159000,
+        "bed": 3,
+        "city": "Mount Pleasant",
+        "state": "Texas"
+      },
+      {
+        "area": 1980,
+        "price": 99900,
+        "bed": 3,
+        "city": "Euclid",
+        "state": "Ohio"
+      },
+      {
+        "area": 1634,
+        "price": 245000,
+        "bed": 3,
+        "city": "Salisbury",
+        "state": "North Carolina"
+      },
+      {
+        "area": 1910,
+        "price": 523670,
+        "bed": 2,
+        "city": "Northbrook",
+        "state": "Illinois"
+      },
+      {
+        "area": 4200,
+        "price": 575000,
+        "bed": 5,
+        "city": "Defiance",
+        "state": "Missouri"
+      },
+      {
+        "area": 1760,
+        "price": 129900,
+        "bed": 2,
+        "city": "La Crosse",
+        "state": "Wisconsin"
+      },
+      {
+        "area": 1100,
+        "price": 89900,
+        "bed": 3,
+        "city": "Robbins",
+        "state": "Illinois"
+      },
+      {
+        "area": 1760,
+        "price": 179000,
+        "bed": 3,
+        "city": "Paso Robles",
+        "state": "California"
+      },
+      {
+        "area": 1873,
+        "price": 1575000,
+        "bed": 3,
+        "city": "New Smyrna Beach",
+        "state": "Florida"
+      },
+      {
+        "area": 2594,
+        "price": 394715,
+        "bed": 4,
+        "city": "Conroe",
+        "state": "Texas"
+      },
+      {
+        "area": 1449,
+        "price": 479000,
+        "bed": 3,
+        "city": "Orangevale",
+        "state": "California"
+      },
+      {
+        "area": 2131,
+        "price": 285000,
+        "bed": 3,
+        "city": "Richmond",
+        "state": "Texas"
+      },
+      {
+        "area": 964,
+        "price": 285000,
+        "bed": 2,
+        "city": "Vancouver",
+        "state": "Washington"
+      },
+      {
+        "area": 1760,
+        "price": 298000,
+        "bed": 1,
+        "city": "Great Neck",
+        "state": "New York"
+      },
+      {
+        "area": 1028,
+        "price": 100000,
+        "bed": 3,
+        "city": "Arecibo",
+        "state": "Puerto Rico"
+      },
+      {
+        "area": 2196,
+        "price": 303390,
+        "bed": 4,
+        "city": "Chapin",
+        "state": "South Carolina"
+      },
+      {
+        "area": 1760,
+        "price": 437095,
+        "bed": 5,
+        "city": "Stockbridge",
+        "state": "Georgia"
+      },
+      {
+        "area": 1604,
+        "price": 150000,
+        "bed": 3,
+        "city": "Arecibo",
+        "state": "Puerto Rico"
+      },
+      {
+        "area": 4143,
+        "price": 469900,
+        "bed": 5,
+        "city": "Dupont",
+        "state": "Pennsylvania"
+      },
+      {
+        "area": 2235,
+        "price": 304900,
+        "bed": 4,
+        "city": "Sumter",
+        "state": "South Carolina"
+      },
+      {
+        "area": 1760,
+        "price": 419000,
+        "bed": 3,
+        "city": "Tucson",
+        "state": "Arizona"
+      },
+      {
+        "area": 3362,
+        "price": 799900,
+        "bed": 5,
+        "city": "Kirkwood",
+        "state": "Missouri"
+      },
+      {
+        "area": 1935,
+        "price": 485000,
+        "bed": 3,
+        "city": "Charlotte",
+        "state": "North Carolina"
+      },
+      {
+        "area": 1760,
+        "price": 40000,
+        "bed": 3,
+        "city": "Traverse City",
+        "state": "Michigan"
+      },
+      {
+        "area": 1200,
+        "price": 270000,
+        "bed": 3,
+        "city": "Orlando",
+        "state": "Florida"
+      },
+      {
+        "area": 2028,
+        "price": 255000,
+        "bed": 4,
+        "city": "Georgetown",
+        "state": "Kentucky"
+      },
+      {
+        "area": 1760,
+        "price": 65000,
+        "bed": 2,
+        "city": "Greenville",
+        "state": "South Carolina"
+      },
+      {
+        "area": 1100,
+        "price": 159900,
+        "bed": 3,
+        "city": "De Soto",
+        "state": "Missouri"
+      },
+      {
+        "area": 1228,
+        "price": 580000,
+        "bed": 2,
+        "city": "Nokomis",
+        "state": "Florida"
+      },
+      {
+        "area": 2440,
+        "price": 925000,
+        "bed": 4,
+        "city": "Lincoln City",
+        "state": "Oregon"
+      },
+      {
+        "area": 1440,
+        "price": 120000,
+        "bed": 2,
+        "city": "Riverside",
+        "state": "California"
+      },
+      {
+        "area": 1422,
+        "price": 190790,
+        "bed": 3,
+        "city": "Socorro",
+        "state": "Texas"
+      },
+      {
+        "area": 1476,
+        "price": 479950,
+        "bed": 4,
+        "city": "Everett",
+        "state": "Washington"
+      },
+      {
+        "area": 1333,
+        "price": 255500,
+        "bed": 3,
+        "city": "Helena",
+        "state": "Alabama"
+      },
+      {
+        "area": 1577,
+        "price": 225000,
+        "bed": 3,
+        "city": "Irondale",
+        "state": "Alabama"
+      },
+      {
+        "area": 2018,
+        "price": 444990,
+        "bed": 2,
+        "city": "Indio",
+        "state": "California"
+      },
+      {
+        "area": 2220,
+        "price": 329900,
+        "bed": 3,
+        "city": "Saint Louis Park",
+        "state": "Minnesota"
+      },
+      {
+        "area": 2100,
+        "price": 279900,
+        "bed": 4,
+        "city": "Rice",
+        "state": "Minnesota"
+      },
+      {
+        "area": 1760,
+        "price": 471825,
+        "bed": 2,
+        "city": "Bethlehem",
+        "state": "New York"
+      },
+      {
+        "area": 1760,
+        "price": 2950000,
+        "bed": 3,
+        "city": "Princeville",
+        "state": "Hawaii"
+      },
+      {
+        "area": 844,
+        "price": 259900,
+        "bed": 2,
+        "city": "Weymouth",
+        "state": "Massachusetts"
+      },
+      {
+        "area": 1092,
+        "price": 280000,
+        "bed": 2,
+        "city": "Piedmont",
+        "state": "Ohio"
+      },
+      {
+        "area": 4248,
+        "price": 1250000,
+        "bed": 4,
+        "city": "Hammonton",
+        "state": "New Jersey"
+      },
+      {
+        "area": 2961,
+        "price": 375000,
+        "bed": 4,
+        "city": "Barceloneta",
+        "state": "Puerto Rico"
+      },
+      {
+        "area": 1760,
+        "price": 58752,
+        "bed": 3,
+        "city": "Meadows Of Dan",
+        "state": "Virginia"
+      },
+      {
+        "area": 1200,
+        "price": 175000,
+        "bed": 3,
+        "city": "Baltimore",
+        "state": "Maryland"
+      },
+      {
+        "area": 1348,
+        "price": 595000,
+        "bed": 3,
+        "city": "Antioch",
+        "state": "California"
+      },
+      {
+        "area": 840,
+        "price": 32000,
+        "bed": 2,
+        "city": "Fort Pierce",
+        "state": "Florida"
+      },
+      {
+        "area": 1168,
+        "price": 159000,
+        "bed": 2,
+        "city": "Athens",
+        "state": "Georgia"
+      },
+      {
+        "area": 720,
+        "price": 35000,
+        "bed": 3,
+        "city": "Riverton",
+        "state": "Wyoming"
+      },
+      {
+        "area": 1212,
+        "price": 299900,
+        "bed": 2,
+        "city": "Plantation",
+        "state": "Florida"
+      },
+      {
+        "area": 1230,
+        "price": 499900,
+        "bed": 2,
+        "city": "Aventura",
+        "state": "Florida"
+      },
+      {
+        "area": 1760,
+        "price": 359000,
+        "bed": 2,
+        "city": "Chicago",
+        "state": "Illinois"
+      },
+      {
+        "area": 1785,
+        "price": 495000,
+        "bed": 3,
+        "city": "Modesto",
+        "state": "California"
+      },
+      {
+        "area": 1760,
+        "price": 44500,
+        "bed": 3,
+        "city": "Bell",
+        "state": "Florida"
+      },
+      {
+        "area": 1760,
+        "price": 42900,
+        "bed": 3,
+        "city": "Pueblo West",
+        "state": "Colorado"
+      },
+      {
+        "area": 1760,
+        "price": 399900,
+        "bed": 3,
+        "city": "Indian Head",
+        "state": "Maryland"
+      },
+      {
+        "area": 1760,
+        "price": 799900,
+        "bed": 3,
+        "city": "Chicago",
+        "state": "Illinois"
+      },
+      {
+        "area": 1760,
+        "price": 69900,
+        "bed": 3,
+        "city": "Somerset",
+        "state": "Wisconsin"
+      },
+      {
+        "area": 700,
+        "price": 59200,
+        "bed": 2,
+        "city": "Dorado",
+        "state": "Puerto Rico"
+      },
+      {
+        "area": 1760,
+        "price": 94900,
+        "bed": 3,
+        "city": "Sharpsville",
+        "state": "Pennsylvania"
+      },
+      {
+        "area": 3431,
+        "price": 586555,
+        "bed": 6,
+        "city": "Wilmington",
+        "state": "North Carolina"
+      },
+      {
+        "area": 1760,
+        "price": 435000,
+        "bed": 3,
+        "city": "Fords",
+        "state": "New Jersey"
+      },
+      {
+        "area": 1525,
+        "price": 315000,
+        "bed": 3,
+        "city": "Clayton",
+        "state": "North Carolina"
+      },
+      {
+        "area": 1819,
+        "price": 449900,
+        "bed": 3,
+        "city": "Columbus",
+        "state": "Ohio"
+      },
+      {
+        "area": 1488,
+        "price": 49750,
+        "bed": 2,
+        "city": "Fort Pierce",
+        "state": "Florida"
+      },
+      {
+        "area": 1760,
+        "price": 93500,
+        "bed": 3,
+        "city": "Gainesville",
+        "state": "Georgia"
+      },
+      {
+        "area": 1423,
+        "price": 129900,
+        "bed": 3,
+        "city": "Weirton",
+        "state": "West Virginia"
+      },
+      {
+        "area": 3096,
+        "price": 875000,
+        "bed": 3,
+        "city": "Houston",
+        "state": "Texas"
+      },
+      {
+        "area": 2154,
+        "price": 715000,
+        "bed": 3,
+        "city": "Palm Beach Gardens",
+        "state": "Florida"
+      },
+      {
+        "area": 2924,
+        "price": 385000,
+        "bed": 4,
+        "city": "Bixby",
+        "state": "Oklahoma"
+      },
+      {
+        "area": 1670,
+        "price": 379000,
+        "bed": 2,
+        "city": "Boalsburg",
+        "state": "Pennsylvania"
+      },
+      {
+        "area": 1400,
+        "price": 399000,
+        "bed": 3,
+        "city": "Redding",
+        "state": "California"
+      },
+      {
+        "area": 1080,
+        "price": 310000,
+        "bed": 2,
+        "city": "Dallas",
+        "state": "Texas"
+      },
+      {
+        "area": 3654,
+        "price": 62000,
+        "bed": 5,
+        "city": "Pittsburgh",
+        "state": "Pennsylvania"
+      },
+      {
+        "area": 980,
+        "price": 39900,
+        "bed": 3,
+        "city": "Manheim",
+        "state": "Pennsylvania"
+      },
+      {
+        "area": 2628,
+        "price": 349380,
+        "bed": 4,
+        "city": "San Antonio",
+        "state": "Texas"
+      },
+      {
+        "area": 2648,
+        "price": 499150,
+        "bed": 3,
+        "city": "Richmond",
+        "state": "Virginia"
+      },
+      {
+        "area": 1760,
+        "price": 560000,
+        "bed": 3,
+        "city": "Round Top",
+        "state": "Texas"
+      },
+      {
+        "area": 1260,
+        "price": 70000,
+        "bed": 3,
+        "city": "Birmingham",
+        "state": "Alabama"
+      },
+      {
+        "area": 1760,
+        "price": 134000,
+        "bed": 3,
+        "city": "Sheboygan",
+        "state": "Wisconsin"
+      },
+      {
+        "area": 1092,
+        "price": 339000,
+        "bed": 2,
+        "city": "Montgomery",
+        "state": "New York"
+      },
+      {
+        "area": 1760,
+        "price": 59999,
+        "bed": 3,
+        "city": "Socorro",
+        "state": "Texas"
+      },
+      {
+        "area": 1760,
+        "price": 19000,
+        "bed": 3,
+        "city": "Cleveland",
+        "state": "Tennessee"
+      },
+      {
+        "area": 2340,
+        "price": 431900,
+        "bed": 3,
+        "city": "Mint Hill",
+        "state": "North Carolina"
+      },
+      {
+        "area": 1170,
+        "price": 160000,
+        "bed": 2,
+        "city": "Pollocksville",
+        "state": "North Carolina"
+      },
+      {
+        "area": 2136,
+        "price": 479900,
+        "bed": 3,
+        "city": "Bonita Springs",
+        "state": "Florida"
+      },
+      {
+        "area": 3842,
+        "price": 425000,
+        "bed": 4,
+        "city": "Marietta",
+        "state": "Georgia"
+      },
+      {
+        "area": 2894,
+        "price": 665000,
+        "bed": 3,
+        "city": "Williams",
+        "state": "Oregon"
+      },
+      {
+        "area": 1760,
+        "price": 1321000,
+        "bed": 3,
+        "city": "Cabo Rojo",
+        "state": "Puerto Rico"
+      },
+      {
+        "area": 1070,
+        "price": 255000,
+        "bed": 3,
+        "city": "Charlotte",
+        "state": "North Carolina"
+      },
+      {
+        "area": 800,
+        "price": 50000,
+        "bed": 2,
+        "city": "Baton Rouge",
+        "state": "Louisiana"
+      },
+      {
+        "area": 5040,
+        "price": 2200000,
+        "bed": 5,
+        "city": "Savannah",
+        "state": "Georgia"
+      },
+      {
+        "area": 1760,
+        "price": 101000,
+        "bed": 3,
+        "city": "Monroe",
+        "state": "Michigan"
+      },
+      {
+        "area": 1827,
+        "price": 330000,
+        "bed": 3,
+        "city": "Englewood",
+        "state": "Colorado"
+      },
+      {
+        "area": 1296,
+        "price": 630000,
+        "bed": 3,
+        "city": "Greenfield Township",
+        "state": "Pennsylvania"
+      },
+      {
+        "area": 1272,
+        "price": 179900,
+        "bed": 2,
+        "city": "Ocala",
+        "state": "Florida"
+      },
+      {
+        "area": 2052,
+        "price": 120000,
+        "bed": 4,
+        "city": "Zanesville",
+        "state": "Ohio"
+      },
+      {
+        "area": 1308,
+        "price": 215000,
+        "bed": 3,
+        "city": "Fayetteville",
+        "state": "Georgia"
+      },
+      {
+        "area": 3230,
+        "price": 599700,
+        "bed": 5,
+        "city": "Flowery Branch",
+        "state": "Georgia"
+      },
+      {
+        "area": 1760,
+        "price": 48000,
+        "bed": 3,
+        "city": "Houston",
+        "state": "Florida"
+      },
+      {
+        "area": 2052,
+        "price": 146000,
+        "bed": 3,
+        "city": "Jacksonville",
+        "state": "North Carolina"
+      },
+      {
+        "area": 1760,
+        "price": 39000,
+        "bed": 3,
+        "city": "Saluda",
+        "state": "North Carolina"
+      },
+      {
+        "area": 1519,
+        "price": 514000,
+        "bed": 3,
+        "city": "Naples",
+        "state": "Florida"
+      },
+      {
+        "area": 1215,
+        "price": 49900,
+        "bed": 4,
+        "city": "Martinsville",
+        "state": "Virginia"
+      },
+      {
+        "area": 2724,
+        "price": 875000,
+        "bed": 3,
+        "city": "Clayton",
+        "state": "Missouri"
+      },
+      {
+        "area": 1856,
+        "price": 650000,
+        "bed": 4,
+        "city": "Carson",
+        "state": "California"
+      },
+      {
+        "area": 1404,
+        "price": 375000,
+        "bed": 3,
+        "city": "Welches",
+        "state": "Oregon"
+      },
+      {
+        "area": 1064,
+        "price": 210000,
+        "bed": 2,
+        "city": "Tampa",
+        "state": "Florida"
+      },
+      {
+        "area": 3587,
+        "price": 698000,
+        "bed": 4,
+        "city": "Bentonville",
+        "state": "Arkansas"
+      },
+      {
+        "area": 1760,
+        "price": 154000,
+        "bed": 3,
+        "city": "Sturgis",
+        "state": "Michigan"
+      },
+      {
+        "area": 1760,
+        "price": 59000,
+        "bed": 3,
+        "city": "Loon Lake",
+        "state": "New York"
+      },
+      {
+        "area": 1375,
+        "price": 369000,
+        "bed": 3,
+        "city": "Buckeye",
+        "state": "Arizona"
+      },
+      {
+        "area": 3182,
+        "price": 425000,
+        "bed": 4,
+        "city": "Chesterfield",
+        "state": "Missouri"
+      },
+      {
+        "area": 1760,
+        "price": 499000,
+        "bed": 3,
+        "city": "Vista",
+        "state": "California"
+      },
+      {
+        "area": 2186,
+        "price": 698000,
+        "bed": 4,
+        "city": "Roseville",
+        "state": "California"
+      },
+      {
+        "area": 1338,
+        "price": 364900,
+        "bed": 4,
+        "city": "Addison",
+        "state": "Illinois"
+      },
+      {
+        "area": 1859,
+        "price": 495000,
+        "bed": 3,
+        "city": "San Jacinto",
+        "state": "California"
+      },
+      {
+        "area": 1760,
+        "price": 18000,
+        "bed": 3,
+        "city": "North Port",
+        "state": "Florida"
+      },
+      {
+        "area": 3024,
+        "price": 644463,
+        "bed": 4,
+        "city": "Wilton",
+        "state": "New York"
+      },
+      {
+        "area": 3614,
+        "price": 950000,
+        "bed": 4,
+        "city": "Jefferson",
+        "state": "Oregon"
+      },
+      {
+        "area": 1958,
+        "price": 400000,
+        "bed": 3,
+        "city": "Crescent City",
+        "state": "California"
+      },
+      {
+        "area": 1570,
+        "price": 739000,
+        "bed": 3,
+        "city": "Indian Shores",
+        "state": "Florida"
+      },
+      {
+        "area": 1829,
+        "price": 391990,
+        "bed": 4,
+        "city": "Cape Coral",
+        "state": "Florida"
+      },
+      {
+        "area": 1858,
+        "price": 347990,
+        "bed": 3,
+        "city": "Fishers",
+        "state": "Indiana"
+      },
+      {
+        "area": 1056,
+        "price": 68000,
+        "bed": 3,
+        "city": "Point",
+        "state": "Texas"
+      },
+      {
+        "area": 1760,
+        "price": 250000,
+        "bed": 2,
+        "city": "Fort Lee",
+        "state": "New Jersey"
+      },
+      {
+        "area": 2031,
+        "price": 284900,
+        "bed": 3,
+        "city": "Maple Grove",
+        "state": "Minnesota"
+      },
+      {
+        "area": 1760,
+        "price": 76000,
+        "bed": 3,
+        "city": "Cathlamet",
+        "state": "Washington"
+      },
+      {
+        "area": 1584,
+        "price": 175000,
+        "bed": 2,
+        "city": "Moreno Valley",
+        "state": "California"
+      },
+      {
+        "area": 1760,
+        "price": 10000,
+        "bed": 3,
+        "city": "Tobyhanna",
+        "state": "Pennsylvania"
+      },
+      {
+        "area": 2957,
+        "price": 409900,
+        "bed": 5,
+        "city": "Oregon",
+        "state": "Ohio"
+      },
+      {
+        "area": 935,
+        "price": 910000,
+        "bed": 2,
+        "city": "New York City",
+        "state": "New York"
+      },
+      {
+        "area": 2664,
+        "price": 599000,
+        "bed": 3,
+        "city": "Placitas",
+        "state": "New Mexico"
+      },
+      {
+        "area": 1760,
+        "price": 40000,
+        "bed": 3,
+        "city": "Utuado",
+        "state": "Puerto Rico"
+      },
+      {
+        "area": 1625,
+        "price": 149900,
+        "bed": 3,
+        "city": "Sutherland",
+        "state": "Iowa"
+      },
+      {
+        "area": 1760,
+        "price": 24500,
+        "bed": 3,
+        "city": "Arizona City",
+        "state": "Arizona"
+      },
+      {
+        "area": 986,
+        "price": 137500,
+        "bed": 3,
+        "city": "Knoxville",
+        "state": "Iowa"
+      },
+      {
+        "area": 2428,
+        "price": 481169,
+        "bed": 4,
+        "city": "Iron Station",
+        "state": "North Carolina"
+      },
+      {
+        "area": 1365,
+        "price": 549000,
+        "bed": 3,
+        "city": "Oceanside",
+        "state": "California"
+      },
+      {
+        "area": 1760,
+        "price": 485000,
+        "bed": 3,
+        "city": "Springfield",
+        "state": "New Jersey"
+      },
+      {
+        "area": 1208,
+        "price": 154900,
+        "bed": 3,
+        "city": "Harlingen",
+        "state": "Texas"
+      },
+      {
+        "area": 1644,
+        "price": 2399800,
+        "bed": 3,
+        "city": "Kings Beach",
+        "state": "California"
+      },
+      {
+        "area": 854,
+        "price": 174000,
+        "bed": 3,
+        "city": "Yuma",
+        "state": "Arizona"
+      },
+      {
+        "area": 1350,
+        "price": 165000,
+        "bed": 3,
+        "city": "Roanoke",
+        "state": "Virginia"
+      },
+      {
+        "area": 2808,
+        "price": 469900,
+        "bed": 4,
+        "city": "Wausau",
+        "state": "Wisconsin"
+      },
+      {
+        "area": 1760,
+        "price": 324500,
+        "bed": 3,
+        "city": "Burr Ridge",
+        "state": "Illinois"
+      },
+      {
+        "area": 1570,
+        "price": 157900,
+        "bed": 3,
+        "city": "Canton",
+        "state": "Ohio"
+      },
+      {
+        "area": 864,
+        "price": 190000,
+        "bed": 2,
+        "city": "Fredericksburg",
+        "state": "Virginia"
+      },
+      {
+        "area": 2420,
+        "price": 409900,
+        "bed": 4,
+        "city": "Geneva",
+        "state": "Illinois"
+      },
+      {
+        "area": 1901,
+        "price": 449900,
+        "bed": 3,
+        "city": "Dighton",
+        "state": "Massachusetts"
+      },
+      {
+        "area": 1708,
+        "price": 374855,
+        "bed": 3,
+        "city": "Lewisville",
+        "state": "Texas"
+      },
+      {
+        "area": 1179,
+        "price": 424950,
+        "bed": 3,
+        "city": "Gresham",
+        "state": "Oregon"
+      },
+      {
+        "area": 1292,
+        "price": 210000,
+        "bed": 3,
+        "city": "Annapolis",
+        "state": "Maryland"
+      },
+      {
+        "area": 1872,
+        "price": 469000,
+        "bed": 3,
+        "city": "Bowie",
+        "state": "Maryland"
+      },
+      {
+        "area": 1760,
+        "price": 69900,
+        "bed": 3,
+        "city": "Elizabeth City",
+        "state": "North Carolina"
+      },
+      {
+        "area": 3133,
+        "price": 540565,
+        "bed": 5,
+        "city": "Charlottesville",
+        "state": "Virginia"
+      },
+      {
+        "area": 1701,
+        "price": 463990,
+        "bed": 4,
+        "city": "Saint Augustine",
+        "state": "Florida"
+      },
+      {
+        "area": 2820,
+        "price": 759999,
+        "bed": 3,
+        "city": "Spicewood",
+        "state": "Texas"
+      },
+      {
+        "area": 2567,
+        "price": 417290,
+        "bed": 4,
+        "city": "Stockbridge",
+        "state": "Georgia"
+      },
+      {
+        "area": 1760,
+        "price": 75000,
+        "bed": 3,
+        "city": "Willamina",
+        "state": "Oregon"
+      },
+      {
+        "area": 904,
+        "price": 335000,
+        "bed": 3,
+        "city": "Springfield",
+        "state": "Oregon"
+      },
+      {
+        "area": 2377,
+        "price": 435000,
+        "bed": 4,
+        "city": "Tucson",
+        "state": "Arizona"
+      },
+      {
+        "area": 1088,
+        "price": 139900,
+        "bed": 3,
+        "city": "Kokomo",
+        "state": "Indiana"
+      },
+      {
+        "area": 1877,
+        "price": 1295000,
+        "bed": 4,
+        "city": "Berkeley",
+        "state": "California"
+      },
+      {
+        "area": 1760,
+        "price": 799000,
+        "bed": 3,
+        "city": "Priest River",
+        "state": "Idaho"
+      },
+      {
+        "area": 1582,
+        "price": 229000,
+        "bed": 3,
+        "city": "Willingboro",
+        "state": "New Jersey"
+      },
+      {
+        "area": 1964,
+        "price": 379000,
+        "bed": 3,
+        "city": "Elon",
+        "state": "North Carolina"
+      },
+      {
+        "area": 2160,
+        "price": 188500,
+        "bed": 4,
+        "city": "Grinnell",
+        "state": "Iowa"
+      },
+      {
+        "area": 1364,
+        "price": 309900,
+        "bed": 3,
+        "city": "Jacksonville",
+        "state": "Florida"
+      },
+      {
+        "area": 1760,
+        "price": 180000,
+        "bed": 3,
+        "city": "Rocky Top",
+        "state": "Tennessee"
+      },
+      {
+        "area": 1760,
+        "price": 77000,
+        "bed": 3,
+        "city": "Greensboro",
+        "state": "Georgia"
+      },
+      {
+        "area": 1760,
+        "price": 39900,
+        "bed": 3,
+        "city": "Greeneville",
+        "state": "Tennessee"
+      },
+      {
+        "area": 1904,
+        "price": 924900,
+        "bed": 3,
+        "city": "Santee",
+        "state": "California"
+      },
+      {
+        "area": 1300,
+        "price": 355000,
+        "bed": 3,
+        "city": "Gresham",
+        "state": "Oregon"
+      },
+      {
+        "area": 2234,
+        "price": 1399000,
+        "bed": 2,
+        "city": "Scottsdale",
+        "state": "Arizona"
+      },
+      {
+        "area": 2411,
+        "price": 771995,
+        "bed": 3,
+        "city": "Greenville",
+        "state": "South Carolina"
+      },
+      {
+        "area": 1760,
+        "price": 45000,
+        "bed": 3,
+        "city": "Avon",
+        "state": "Minnesota"
+      },
+      {
+        "area": 1760,
+        "price": 91900,
+        "bed": 3,
+        "city": "DeForest",
+        "state": "Wisconsin"
+      },
+      {
+        "area": 1300,
+        "price": 130000,
+        "bed": 3,
+        "city": "Plant City",
+        "state": "Florida"
+      },
+      {
+        "area": 1760,
+        "price": 78500,
+        "bed": 3,
+        "city": "Lead Hill",
+        "state": "Arkansas"
+      },
+      {
+        "area": 700,
+        "price": 169900,
+        "bed": 2,
+        "city": "Everglades City",
+        "state": "Florida"
+      },
+      {
+        "area": 2440,
+        "price": 349900,
+        "bed": 4,
+        "city": "Decatur",
+        "state": "Georgia"
+      },
+      {
+        "area": 1248,
+        "price": 224900,
+        "bed": 2,
+        "city": "Port Austin",
+        "state": "Michigan"
+      },
+      {
+        "area": 1752,
+        "price": 305000,
+        "bed": 3,
+        "city": "Winter Haven",
+        "state": "Florida"
+      },
+      {
+        "area": 2200,
+        "price": 636848,
+        "bed": 3,
+        "city": "Garberville",
+        "state": "California"
+      },
+      {
+        "area": 2645,
+        "price": 479000,
+        "bed": 4,
+        "city": "Cartersville",
+        "state": "Georgia"
+      },
+      {
+        "area": 2400,
+        "price": 312900,
+        "bed": 4,
+        "city": "Saint Marys",
+        "state": "Georgia"
+      },
+      {
+        "area": 1490,
+        "price": 385000,
+        "bed": 3,
+        "city": "East Helena",
+        "state": "Montana"
+      },
+      {
+        "area": 4420,
+        "price": 1600000,
+        "bed": 6,
+        "city": "Los Angeles",
+        "state": "California"
+      },
+      {
+        "area": 1892,
+        "price": 180000,
+        "bed": 3,
+        "city": "Tipton",
+        "state": "Indiana"
+      },
+      {
+        "area": 1760,
+        "price": 30000,
+        "bed": 3,
+        "city": "Golden Valley",
+        "state": "Arizona"
+      },
+      {
+        "area": 2638,
+        "price": 795000,
+        "bed": 5,
+        "city": "Vancouver",
+        "state": "Washington"
+      },
+      {
+        "area": 1534,
+        "price": 205000,
+        "bed": 2,
+        "city": "Green Valley",
+        "state": "Arizona"
+      },
+      {
+        "area": 1236,
+        "price": 350000,
+        "bed": 2,
+        "city": "West Palm Beach",
+        "state": "Florida"
+      },
+      {
+        "area": 1760,
+        "price": 239000,
+        "bed": 3,
+        "city": "Goodrich",
+        "state": "Texas"
+      },
+      {
+        "area": 1785,
+        "price": 539000,
+        "bed": 4,
+        "city": "Canyon Lake",
+        "state": "California"
+      },
+      {
+        "area": 1080,
+        "price": 325000,
+        "bed": 3,
+        "city": "Olivehurst",
+        "state": "California"
+      },
+      {
+        "area": 1987,
+        "price": 519900,
+        "bed": 3,
+        "city": "Raleigh",
+        "state": "North Carolina"
+      },
+      {
+        "area": 2767,
+        "price": 1300000,
+        "bed": 7,
+        "city": "Dorado",
+        "state": "Puerto Rico"
+      },
+      {
+        "area": 2528,
+        "price": 699000,
+        "bed": 4,
+        "city": "Tucson",
+        "state": "Arizona"
+      },
+      {
+        "area": 2365,
+        "price": 199900,
+        "bed": 4,
+        "city": "Lakeland",
+        "state": "Florida"
+      },
+      {
+        "area": 1760,
+        "price": 38000,
+        "bed": 3,
+        "city": "Richmond",
+        "state": "Virginia"
+      },
+      {
+        "area": 1624,
+        "price": 189900,
+        "bed": 4,
+        "city": "Bradley",
+        "state": "Illinois"
+      },
+      {
+        "area": 924,
+        "price": 129900,
+        "bed": 2,
+        "city": "Talbott",
+        "state": "Tennessee"
+      },
+      {
+        "area": 1440,
+        "price": 299000,
+        "bed": 3,
+        "city": "Phelan",
+        "state": "California"
+      },
+      {
+        "area": 1584,
+        "price": 689000,
+        "bed": 4,
+        "city": "Gaithersburg",
+        "state": "Maryland"
+      },
+      {
+        "area": 2300,
+        "price": 299900,
+        "bed": 4,
+        "city": "Baltimore",
+        "state": "Maryland"
+      },
+      {
+        "area": 1514,
+        "price": 382000,
+        "bed": 2,
+        "city": "Delray Beach",
+        "state": "Florida"
+      },
+      {
+        "area": 3250,
+        "price": 463093,
+        "bed": 5,
+        "city": "Decatur",
+        "state": "Alabama"
+      },
+      {
+        "area": 1356,
+        "price": 35000,
+        "bed": 3,
+        "city": "East Cleveland",
+        "state": "Ohio"
+      },
+      {
+        "area": 1760,
+        "price": 144900,
+        "bed": 4,
+        "city": "Hatillo",
+        "state": "Puerto Rico"
+      },
+      {
+        "area": 1760,
+        "price": 270000,
+        "bed": 3,
+        "city": "Greenville",
+        "state": "South Carolina"
+      },
+      {
+        "area": 2600,
+        "price": 750000,
+        "bed": 5,
+        "city": "Bland",
+        "state": "Virginia"
+      },
+      {
+        "area": 1212,
+        "price": 161500,
+        "bed": 3,
+        "city": "Dallas",
+        "state": "Texas"
+      },
+      {
+        "area": 1166,
+        "price": 118418,
+        "bed": 3,
+        "city": "Bedford",
+        "state": "Ohio"
+      },
+      {
+        "area": 1404,
+        "price": 350000,
+        "bed": 2,
+        "city": "Bonita Springs",
+        "state": "Florida"
+      },
+      {
+        "area": 2838,
+        "price": 405900,
+        "bed": 4,
+        "city": "Mechanicsburg",
+        "state": "Pennsylvania"
+      },
+      {
+        "area": 1760,
+        "price": 100000,
+        "bed": 3,
+        "city": "Lumberton",
+        "state": "Mississippi"
+      },
+      {
+        "area": 2800,
+        "price": 1395000,
+        "bed": 3,
+        "city": "La Quinta",
+        "state": "California"
+      },
+      {
+        "area": 1445,
+        "price": 275000,
+        "bed": 2,
+        "city": "Brentwood",
+        "state": "Missouri"
+      },
+      {
+        "area": 1760,
+        "price": 679500,
+        "bed": 3,
+        "city": "Visalia",
+        "state": "California"
+      },
+      {
+        "area": 3258,
+        "price": 1059900,
+        "bed": 4,
+        "city": "Camp Connell",
+        "state": "California"
+      },
+      {
+        "area": 2762,
+        "price": 635000,
+        "bed": 3,
+        "city": "New River",
+        "state": "Arizona"
+      },
+      {
+        "area": 1760,
+        "price": 65000,
+        "bed": 3,
+        "city": "McArthur",
+        "state": "California"
+      },
+      {
+        "area": 1588,
+        "price": 85000,
+        "bed": 2,
+        "city": "Breckenridge",
+        "state": "Texas"
+      },
+      {
+        "area": 1760,
+        "price": 59900,
+        "bed": 3,
+        "city": "Mackinac Island",
+        "state": "Michigan"
+      },
+      {
+        "area": 1760,
+        "price": 295000,
+        "bed": 3,
+        "city": "Charlotte",
+        "state": "North Carolina"
+      },
+      {
+        "area": 1513,
+        "price": 899999,
+        "bed": 3,
+        "city": "Los Angeles",
+        "state": "California"
+      },
+      {
+        "area": 2700,
+        "price": 564672,
+        "bed": 4,
+        "city": "Gilbertsville",
+        "state": "Pennsylvania"
+      },
+      {
+        "area": 1760,
+        "price": 82500,
+        "bed": 3,
+        "city": "Sheridan",
+        "state": "Wyoming"
+      },
+      {
+        "area": 1222,
+        "price": 850000,
+        "bed": 3,
+        "city": "Gardena",
+        "state": "California"
+      },
+      {
+        "area": 2355,
+        "price": 459900,
+        "bed": 5,
+        "city": "Richmond",
+        "state": "Kentucky"
+      },
+      {
+        "area": 1456,
+        "price": 79995,
+        "bed": 2,
+        "city": "Homosassa",
+        "state": "Florida"
+      },
+      {
+        "area": 1760,
+        "price": 229900,
+        "bed": 3,
+        "city": "Mineral Ridge",
+        "state": "Ohio"
+      },
+      {
+        "area": 1760,
+        "price": 76000,
+        "bed": 2,
+        "city": "Burlington",
+        "state": "North Carolina"
+      },
+      {
+        "area": 3240,
+        "price": 2200000,
+        "bed": 4,
+        "city": "Hilo",
+        "state": "Hawaii"
+      },
+      {
+        "area": 1378,
+        "price": 699999,
+        "bed": 3,
+        "city": "Aventura",
+        "state": "Florida"
+      },
+      {
+        "area": 1544,
+        "price": 399000,
+        "bed": 2,
+        "city": "Dallas",
+        "state": "Texas"
+      },
+      {
+        "area": 2707,
+        "price": 349000,
+        "bed": 3,
+        "city": "Danville",
+        "state": "Indiana"
+      },
+      {
+        "area": 2662,
+        "price": 460000,
+        "bed": 6,
+        "city": "Magnolia",
+        "state": "Texas"
+      },
+      {
+        "area": 1778,
+        "price": 240000,
+        "bed": 3,
+        "city": "Appleton",
+        "state": "Wisconsin"
+      },
+      {
+        "area": 2630,
+        "price": 469950,
+        "bed": 4,
+        "city": "Salt Lake City",
+        "state": "Utah"
+      },
+      {
+        "area": 2878,
+        "price": 430000,
+        "bed": 4,
+        "city": "Yorktown",
+        "state": "Virginia"
+      },
+      {
+        "area": 1760,
+        "price": 75000,
+        "bed": 3,
+        "city": "Fairplay",
+        "state": "Colorado"
+      },
+      {
+        "area": 1760,
+        "price": 18687,
+        "bed": 2,
+        "city": "Massillon",
+        "state": "Ohio"
+      },
+      {
+        "area": 3480,
+        "price": 479000,
+        "bed": 4,
+        "city": "Milwaukie",
+        "state": "Oregon"
+      },
+      {
+        "area": 5034,
+        "price": 849800,
+        "bed": 7,
+        "city": "Basehor",
+        "state": "Kansas"
+      },
+      {
+        "area": 1760,
+        "price": 200000,
+        "bed": 3,
+        "city": "Lucedale",
+        "state": "Mississippi"
+      },
+      {
+        "area": 1125,
+        "price": 235000,
+        "bed": 3,
+        "city": "Gainesville",
+        "state": "Florida"
+      },
+      {
+        "area": 1760,
+        "price": 27000,
+        "bed": 3,
+        "city": "Morgantown",
+        "state": "West Virginia"
+      },
+      {
+        "area": 1443,
+        "price": 450000,
+        "bed": 4,
+        "city": "Jackson",
+        "state": "California"
+      },
+      {
+        "area": 980,
+        "price": 359000,
+        "bed": 2,
+        "city": "Foster",
+        "state": "Rhode Island"
+      },
+      {
+        "area": 1593,
+        "price": 1399000,
+        "bed": 3,
+        "city": "Fremont",
+        "state": "California"
+      },
+      {
+        "area": 1760,
+        "price": 450000,
+        "bed": 3,
+        "city": "Ocean View",
+        "state": "Delaware"
+      },
+      {
+        "area": 1760,
+        "price": 10000,
+        "bed": 3,
+        "city": "Kingston",
+        "state": "Nevada"
+      },
+      {
+        "area": 1284,
+        "price": 239990,
+        "bed": 3,
+        "city": "Sebastian",
+        "state": "Florida"
+      },
+      {
+        "area": 1760,
+        "price": 476000,
+        "bed": 3,
+        "city": "Caddo Mills",
+        "state": "Texas"
+      },
+      {
+        "area": 1829,
+        "price": 289900,
+        "bed": 4,
+        "city": "Jacksonville",
+        "state": "Florida"
+      },
+      {
+        "area": 1760,
+        "price": 14900,
+        "bed": 3,
+        "city": "Punta Gorda",
+        "state": "Florida"
+      },
+      {
+        "area": 1829,
+        "price": 449900,
+        "bed": 3,
+        "city": "Oxford",
+        "state": "Mississippi"
+      },
+      {
+        "area": 1435,
+        "price": 774900,
+        "bed": 4,
+        "city": "Washington",
+        "state": "District of Columbia"
+      },
+      {
+        "area": 1582,
+        "price": 187500,
+        "bed": 3,
+        "city": "Dekalb",
+        "state": "Illinois"
+      },
+      {
+        "area": 2016,
+        "price": 50000,
+        "bed": 3,
+        "city": "Odenville",
+        "state": "Alabama"
+      },
+      {
+        "area": 1760,
+        "price": 300000,
+        "bed": 3,
+        "city": "Hempstead",
+        "state": "Texas"
+      },
+      {
+        "area": 1305,
+        "price": 449900,
+        "bed": 3,
+        "city": "Cathedral City",
+        "state": "California"
+      },
+      {
+        "area": 1235,
+        "price": 150000,
+        "bed": 4,
+        "city": "Jacksonville",
+        "state": "Florida"
+      },
+      {
+        "area": 1695,
+        "price": 407000,
+        "bed": 3,
+        "city": "Lorton",
+        "state": "Virginia"
+      },
+      {
+        "area": 2220,
+        "price": 1200124,
+        "bed": 3,
+        "city": "Miami",
+        "state": "Florida"
+      },
+      {
+        "area": 1480,
+        "price": 55000,
+        "bed": 2,
+        "city": "New Orleans",
+        "state": "Louisiana"
+      },
+      {
+        "area": 2047,
+        "price": 480000,
+        "bed": 5,
+        "city": "Dunwoody",
+        "state": "Georgia"
+      },
+      {
+        "area": 2904,
+        "price": 515000,
+        "bed": 3,
+        "city": "Newcastle",
+        "state": "Oklahoma"
+      },
+      {
+        "area": 1760,
+        "price": 135000,
+        "bed": 3,
+        "city": "Arecibo",
+        "state": "Puerto Rico"
+      },
+      {
+        "area": 672,
+        "price": 759990,
+        "bed": 1,
+        "city": "Conroe",
+        "state": "Texas"
+      },
+      {
+        "area": 2091,
+        "price": 750000,
+        "bed": 2,
+        "city": "Virginia Beach",
+        "state": "Virginia"
+      },
+      {
+        "area": 1976,
+        "price": 510000,
+        "bed": 4,
+        "city": "Wood Village",
+        "state": "Oregon"
+      },
+      {
+        "area": 897,
+        "price": 289000,
+        "bed": 2,
+        "city": "Traverse City",
+        "state": "Michigan"
+      },
+      {
+        "area": 1930,
+        "price": 395000,
+        "bed": 3,
+        "city": "Beverly Hills",
+        "state": "Florida"
+      },
+      {
+        "area": 1504,
+        "price": 524950,
+        "bed": 4,
+        "city": "Waukee",
+        "state": "Iowa"
+      },
+      {
+        "area": 1280,
+        "price": 400000,
+        "bed": 2,
+        "city": "Cocoa Beach",
+        "state": "Florida"
+      },
+      {
+        "area": 1480,
+        "price": 530000,
+        "bed": 3,
+        "city": "Riviera Beach",
+        "state": "Florida"
+      },
+      {
+        "area": 2262,
+        "price": 279000,
+        "bed": 4,
+        "city": "Houston",
+        "state": "Texas"
+      },
+      {
+        "area": 1230,
+        "price": 365000,
+        "bed": 3,
+        "city": "Baldwin",
+        "state": "New York"
+      },
+      {
+        "area": 1753,
+        "price": 309900,
+        "bed": 2,
+        "city": "Avon",
+        "state": "Indiana"
+      },
+      {
+        "area": 1927,
+        "price": 439800,
+        "bed": 3,
+        "city": "Bountiful",
+        "state": "Utah"
+      },
+      {
+        "area": 1933,
+        "price": 195000,
+        "bed": 4,
+        "city": "Isabela",
+        "state": "Puerto Rico"
+      },
+      {
+        "area": 3372,
+        "price": 264900,
+        "bed": 4,
+        "city": "Bethlehem",
+        "state": "New York"
+      },
+      {
+        "area": 1985,
+        "price": 345000,
+        "bed": 4,
+        "city": "Fort Worth",
+        "state": "Texas"
+      },
+      {
+        "area": 1329,
+        "price": 1095000,
+        "bed": 2,
+        "city": "San Diego",
+        "state": "California"
+      },
+      {
+        "area": 1320,
+        "price": 285000,
+        "bed": 3,
+        "city": "Abita Springs",
+        "state": "Louisiana"
+      },
+      {
+        "area": 3431,
+        "price": 134900,
+        "bed": 6,
+        "city": "Garfield Heights",
+        "state": "Ohio"
+      },
+      {
+        "area": 1943,
+        "price": 1949000,
+        "bed": 4,
+        "city": "San Jose",
+        "state": "California"
+      },
+      {
+        "area": 2581,
+        "price": 471990,
+        "bed": 3,
+        "city": "Palmetto",
+        "state": "Florida"
+      },
+      {
+        "area": 3400,
+        "price": 335000,
+        "bed": 4,
+        "city": "Bunker Hill",
+        "state": "West Virginia"
+      },
+      {
+        "area": 1760,
+        "price": 1300000,
+        "bed": 3,
+        "city": "Brooklyn",
+        "state": "New York"
+      },
+      {
+        "area": 1760,
+        "price": 50000,
+        "bed": 3,
+        "city": "Woodstock",
+        "state": "Illinois"
+      },
+      {
+        "area": 2449,
+        "price": 703985,
+        "bed": 5,
+        "city": "Lincoln",
+        "state": "California"
+      },
+      {
+        "area": 1056,
+        "price": 198000,
+        "bed": 4,
+        "city": "Lake Ariel",
+        "state": "Pennsylvania"
+      },
+      {
+        "area": 2160,
+        "price": 859000,
+        "bed": 5,
+        "city": "Mountlake Terrace",
+        "state": "Washington"
+      },
+      {
+        "area": 3678,
+        "price": 765900,
+        "bed": 5,
+        "city": "Cumming",
+        "state": "Georgia"
+      },
+      {
+        "area": 2826,
+        "price": 597000,
+        "bed": 6,
+        "city": "Thermopolis",
+        "state": "Wyoming"
+      },
+      {
+        "area": 977,
+        "price": 499000,
+        "bed": 1,
+        "city": "Calabasas",
+        "state": "California"
+      },
+      {
+        "area": 1450,
+        "price": 239900,
+        "bed": 2,
+        "city": "Elbow Lake",
+        "state": "Minnesota"
+      },
+      {
+        "area": 1633,
+        "price": 520000,
+        "bed": 3,
+        "city": "Miramar",
+        "state": "Florida"
+      },
+      {
+        "area": 1760,
+        "price": 59900,
+        "bed": 3,
+        "city": "Covington",
+        "state": "Louisiana"
+      },
+      {
+        "area": 920,
+        "price": 115000,
+        "bed": 2,
+        "city": "Hollywood",
+        "state": "Florida"
+      },
+      {
+        "area": 5936,
+        "price": 999997,
+        "bed": 4,
+        "city": "Houston",
+        "state": "Texas"
+      },
+      {
+        "area": 1760,
+        "price": 65000,
+        "bed": 3,
+        "city": "Clyde",
+        "state": "North Carolina"
+      },
+      {
+        "area": 1760,
+        "price": 15900,
+        "bed": 3,
+        "city": "Indianola",
+        "state": "Utah"
+      },
+      {
+        "area": 1344,
+        "price": 435000,
+        "bed": 2,
+        "city": "Osteen",
+        "state": "Florida"
+      },
+      {
+        "area": 1473,
+        "price": 157000,
+        "bed": 4,
+        "city": "Lajas",
+        "state": "Puerto Rico"
+      },
+      {
+        "area": 1440,
+        "price": 599000,
+        "bed": 3,
+        "city": "Hampton Bays",
+        "state": "New York"
+      },
+      {
+        "area": 1438,
+        "price": 115000,
+        "bed": 8,
+        "city": "Havana",
+        "state": "Florida"
+      },
+      {
+        "area": 1760,
+        "price": 13900,
+        "bed": 3,
+        "city": "Citrus Springs",
+        "state": "Florida"
+      },
+      {
+        "area": 1242,
+        "price": 155000,
+        "bed": 3,
+        "city": "Greenville",
+        "state": "North Carolina"
+      },
+      {
+        "area": 1934,
+        "price": 309000,
+        "bed": 3,
+        "city": "Rockwall",
+        "state": "Texas"
+      },
+      {
+        "area": 1560,
+        "price": 680000,
+        "bed": 3,
+        "city": "San Marcos",
+        "state": "California"
+      },
+      {
+        "area": 1760,
+        "price": 650000,
+        "bed": 8,
+        "city": "Silex",
+        "state": "Missouri"
+      },
+      {
+        "area": 1030,
+        "price": 73500,
+        "bed": 3,
+        "city": "Percy",
+        "state": "Illinois"
+      },
+      {
+        "area": 1760,
+        "price": 54900,
+        "bed": 3,
+        "city": "Belen",
+        "state": "New Mexico"
+      },
+      {
+        "area": 2784,
+        "price": 585000,
+        "bed": 5,
+        "city": "Hillsboro",
+        "state": "Oregon"
+      },
+      {
+        "area": 3466,
+        "price": 626500,
+        "bed": 4,
+        "city": "Port Tobacco",
+        "state": "Maryland"
+      },
+      {
+        "area": 2577,
+        "price": 849900,
+        "bed": 4,
+        "city": "Turlock",
+        "state": "California"
+      },
+      {
+        "area": 1248,
+        "price": 220000,
+        "bed": 3,
+        "city": "Winter Haven",
+        "state": "Florida"
+      },
+      {
+        "area": 1686,
+        "price": 259900,
+        "bed": 3,
+        "city": "Sugar Land",
+        "state": "Texas"
+      },
+      {
+        "area": 1760,
+        "price": 16000,
+        "bed": 3,
+        "city": "Beaumont",
+        "state": "Texas"
+      },
+      {
+        "area": 1716,
+        "price": 199900,
+        "bed": 3,
+        "city": "Canton",
+        "state": "Ohio"
+      },
+      {
+        "area": 1760,
+        "price": 250000,
+        "bed": 3,
+        "city": "Braselton",
+        "state": "Georgia"
+      },
+      {
+        "area": 2445,
+        "price": 109900,
+        "bed": 3,
+        "city": "Bloomington",
+        "state": "Illinois"
+      },
+      {
+        "area": 1986,
+        "price": 325000,
+        "bed": 3,
+        "city": "Waco",
+        "state": "Texas"
+      },
+      {
+        "area": 1673,
+        "price": 599950,
+        "bed": 4,
+        "city": "Lake Stevens",
+        "state": "Washington"
+      },
+      {
+        "area": 2029,
+        "price": 1925000,
+        "bed": 3,
+        "city": "Danville",
+        "state": "California"
+      },
+      {
+        "area": 1760,
+        "price": 44500,
+        "bed": 3,
+        "city": "Yankton",
+        "state": "South Dakota"
+      },
+      {
+        "area": 1442,
+        "price": 295000,
+        "bed": 3,
+        "city": "Decatur",
+        "state": "Georgia"
+      },
+      {
+        "area": 1460,
+        "price": 320000,
+        "bed": 2,
+        "city": "Bullhead City",
+        "state": "Arizona"
+      },
+      {
+        "area": 2020,
+        "price": 290000,
+        "bed": 3,
+        "city": "Broussard",
+        "state": "Louisiana"
+      },
+      {
+        "area": 3186,
+        "price": 637000,
+        "bed": 4,
+        "city": "Fayetteville",
+        "state": "Arkansas"
+      },
+      {
+        "area": 3037,
+        "price": 2200000,
+        "bed": 4,
+        "city": "San Diego",
+        "state": "California"
+      },
+      {
+        "area": 1174,
+        "price": 229000,
+        "bed": 2,
+        "city": "Dallas",
+        "state": "Texas"
+      },
+      {
+        "area": 1760,
+        "price": 829000,
+        "bed": 5,
+        "city": "Glen Ridge Boro Township",
+        "state": "New Jersey"
+      },
+      {
+        "area": 1760,
+        "price": 37000,
+        "bed": 3,
+        "city": "Port Charlotte",
+        "state": "Florida"
+      },
+      {
+        "area": 2143,
+        "price": 674900,
+        "bed": 3,
+        "city": "Montrose",
+        "state": "Colorado"
+      },
+      {
+        "area": 977,
+        "price": 245000,
+        "bed": 3,
+        "city": "Hanover Park",
+        "state": "Illinois"
+      },
+      {
+        "area": 1064,
+        "price": 359000,
+        "bed": 3,
+        "city": "Modesto",
+        "state": "California"
+      },
+      {
+        "area": 1760,
+        "price": 275000,
+        "bed": 3,
+        "city": "Kansas City",
+        "state": "Kansas"
+      },
+      {
+        "area": 2789,
+        "price": 624900,
+        "bed": 4,
+        "city": "Winchester",
+        "state": "California"
+      },
+      {
+        "area": 2130,
+        "price": 460000,
+        "bed": 3,
+        "city": "Euless",
+        "state": "Texas"
+      },
+      {
+        "area": 4315,
+        "price": 564900,
+        "bed": 5,
+        "city": "Cheshire",
+        "state": "Massachusetts"
+      },
+      {
+        "area": 1760,
+        "price": 94500,
+        "bed": 1,
+        "city": "Bermuda Run",
+        "state": "North Carolina"
+      },
+      {
+        "area": 1760,
+        "price": 600000,
+        "bed": 3,
+        "city": "Joshua",
+        "state": "Texas"
+      },
+      {
+        "area": 2364,
+        "price": 425000,
+        "bed": 4,
+        "city": "Sicklerville",
+        "state": "New Jersey"
+      },
+      {
+        "area": 2135,
+        "price": 363000,
+        "bed": 3,
+        "city": "Nederland",
+        "state": "Texas"
+      },
+      {
+        "area": 1758,
+        "price": 254900,
+        "bed": 3,
+        "city": "Pineville",
+        "state": "Louisiana"
+      },
+      {
+        "area": 1760,
+        "price": 149000,
+        "bed": 3,
+        "city": "Loma",
+        "state": "Colorado"
+      },
+      {
+        "area": 2248,
+        "price": 250000,
+        "bed": 3,
+        "city": "Valdosta",
+        "state": "Georgia"
+      },
+      {
+        "area": 2496,
+        "price": 499900,
+        "bed": 4,
+        "city": "Saint Louis",
+        "state": "Missouri"
+      },
+      {
+        "area": 1760,
+        "price": 1035878,
+        "bed": 3,
+        "city": "Fayetteville",
+        "state": "Texas"
+      },
+      {
+        "area": 1087,
+        "price": 63000,
+        "bed": 4,
+        "city": "Yauco",
+        "state": "Puerto Rico"
+      },
+      {
+        "area": 1760,
+        "price": 15000,
+        "bed": 3,
+        "city": "Madisonville",
+        "state": "Tennessee"
+      },
+      {
+        "area": 1511,
+        "price": 138000,
+        "bed": 3,
+        "city": "Owensboro",
+        "state": "Kentucky"
+      },
+      {
+        "area": 1352,
+        "price": 385000,
+        "bed": 3,
+        "city": "Evanston",
+        "state": "Illinois"
+      },
+      {
+        "area": 1760,
+        "price": 499000,
+        "bed": 3,
+        "city": "Ball Ground",
+        "state": "Georgia"
+      },
+      {
+        "area": 1535,
+        "price": 269000,
+        "bed": 3,
+        "city": "Floresville",
+        "state": "Texas"
+      },
+      {
+        "area": 1600,
+        "price": 250000,
+        "bed": 3,
+        "city": "Harrison",
+        "state": "Arkansas"
+      },
+      {
+        "area": 1760,
+        "price": 111000,
+        "bed": 3,
+        "city": "Clayton",
+        "state": "Georgia"
+      },
+      {
+        "area": 2613,
+        "price": 524900,
+        "bed": 3,
+        "city": "Frederick",
+        "state": "Maryland"
+      },
+      {
+        "area": 1900,
+        "price": 275000,
+        "bed": 4,
+        "city": "Centerton",
+        "state": "Arkansas"
+      },
+      {
+        "area": 1760,
+        "price": 49900,
+        "bed": 3,
+        "city": "Tonopah",
+        "state": "Arizona"
+      },
+      {
+        "area": 2460,
+        "price": 304900,
+        "bed": 3,
+        "city": "Carol Stream",
+        "state": "Illinois"
+      },
+      {
+        "area": 1760,
+        "price": 100000,
+        "bed": 3,
+        "city": "Deposit",
+        "state": "New York"
+      },
+      {
+        "area": 1760,
+        "price": 849000,
+        "bed": 5,
+        "city": "Winston Salem",
+        "state": "North Carolina"
+      },
+      {
+        "area": 1760,
+        "price": 2175000,
+        "bed": 3,
+        "city": "Collinsville",
+        "state": "Alabama"
+      },
+      {
+        "area": 1910,
+        "price": 674950,
+        "bed": 4,
+        "city": "Manteca",
+        "state": "California"
+      },
+      {
+        "area": 1311,
+        "price": 1100000,
+        "bed": 2,
+        "city": "Walnut Creek",
+        "state": "California"
+      },
+      {
+        "area": 1760,
+        "price": 549999,
+        "bed": 3,
+        "city": "North Bellmore",
+        "state": "New York"
+      },
+      {
+        "area": 1320,
+        "price": 279900,
+        "bed": 3,
+        "city": "Landisburg",
+        "state": "Pennsylvania"
+      },
+      {
+        "area": 1456,
+        "price": 45000,
+        "bed": 2,
+        "city": "Fort Pierce",
+        "state": "Florida"
+      },
+      {
+        "area": 2997,
+        "price": 559900,
+        "bed": 4,
+        "city": "Pace",
+        "state": "Florida"
+      },
+      {
+        "area": 1192,
+        "price": 499995,
+        "bed": 2,
+        "city": "Temecula",
+        "state": "California"
+      },
+      {
+        "area": 3152,
+        "price": 611990,
+        "bed": 4,
+        "city": "Fredericksburg",
+        "state": "Virginia"
+      },
+      {
+        "area": 975,
+        "price": 130000,
+        "bed": 2,
+        "city": "Gainesville",
+        "state": "Florida"
+      },
+      {
+        "area": 1806,
+        "price": 95000,
+        "bed": 3,
+        "city": "Baker City",
+        "state": "Oregon"
+      },
+      {
+        "area": 1236,
+        "price": 450000,
+        "bed": 3,
+        "city": "Aurora",
+        "state": "Colorado"
+      },
+      {
+        "area": 1760,
+        "price": 30000,
+        "bed": 3,
+        "city": "Silver City",
+        "state": "New Mexico"
+      },
+      {
+        "area": 3056,
+        "price": 1490000,
+        "bed": 4,
+        "city": "Bothell",
+        "state": "Washington"
+      },
+      {
+        "area": 995,
+        "price": 1995000,
+        "bed": 1,
+        "city": "Manhattan",
+        "state": "New York"
+      },
+      {
+        "area": 1350,
+        "price": 124900,
+        "bed": 3,
+        "city": "Fayetteville",
+        "state": "North Carolina"
+      },
+      {
+        "area": 3469,
+        "price": 925000,
+        "bed": 5,
+        "city": "Leander",
+        "state": "Texas"
+      },
+      {
+        "area": 1760,
+        "price": 239000,
+        "bed": 4,
+        "city": "Jacksons Gap",
+        "state": "Alabama"
+      },
+      {
+        "area": 1690,
+        "price": 1590000,
+        "bed": 3,
+        "city": "Marco Island",
+        "state": "Florida"
+      },
+      {
+        "area": 1760,
+        "price": 750000,
+        "bed": 5,
+        "city": "National City",
+        "state": "California"
+      },
+      {
+        "area": 1760,
+        "price": 359890,
+        "bed": 3,
+        "city": "Dover",
+        "state": "New Jersey"
+      },
+      {
+        "area": 1760,
+        "price": 489000,
+        "bed": 3,
+        "city": "Port Jefferson Station",
+        "state": "New York"
+      },
+      {
+        "area": 2860,
+        "price": 399900,
+        "bed": 4,
+        "city": "Sun Prairie",
+        "state": "Wisconsin"
+      },
+      {
+        "area": 1760,
+        "price": 79900,
+        "bed": 3,
+        "city": "Lancaster",
+        "state": "California"
+      },
+      {
+        "area": 2725,
+        "price": 316000,
+        "bed": 4,
+        "city": "Lexington",
+        "state": "South Carolina"
+      },
+      {
+        "area": 1760,
+        "price": 27800,
+        "bed": 3,
+        "city": "Lithonia",
+        "state": "Georgia"
+      },
+      {
+        "area": 2432,
+        "price": 409900,
+        "bed": 4,
+        "city": "New Brighton",
+        "state": "Minnesota"
+      },
+      {
+        "area": 2928,
+        "price": 699999,
+        "bed": 6,
+        "city": "Coral Springs",
+        "state": "Florida"
+      },
+      {
+        "area": 1064,
+        "price": 419900,
+        "bed": 2,
+        "city": "Burke",
+        "state": "Virginia"
+      },
+      {
+        "area": 2800,
+        "price": 295000,
+        "bed": 4,
+        "city": "Akron",
+        "state": "Ohio"
+      },
+      {
+        "area": 1703,
+        "price": 369990,
+        "bed": 3,
+        "city": "Clermont",
+        "state": "Florida"
+      },
+      {
+        "area": 1443,
+        "price": 455000,
+        "bed": 2,
+        "city": "Gainesville",
+        "state": "Florida"
+      },
+      {
+        "area": 1760,
+        "price": 115000,
+        "bed": 3,
+        "city": "Eureka",
+        "state": "California"
+      },
+      {
+        "area": 3510,
+        "price": 2950000,
+        "bed": 3,
+        "city": "Seattle",
+        "state": "Washington"
+      },
+      {
+        "area": 852,
+        "price": 489000,
+        "bed": 2,
+        "city": "Walnut Creek",
+        "state": "California"
+      },
+      {
+        "area": 5011,
+        "price": 1240000,
+        "bed": 5,
+        "city": "Plymouth",
+        "state": "Minnesota"
+      },
+      {
+        "area": 1462,
+        "price": 119900,
+        "bed": 3,
+        "city": "Longview",
+        "state": "Texas"
+      },
+      {
+        "area": 3570,
+        "price": 949999,
+        "bed": 5,
+        "city": "Roseville",
+        "state": "California"
+      },
+      {
+        "area": 1760,
+        "price": 250000,
+        "bed": 3,
+        "city": "North East",
+        "state": "Pennsylvania"
+      },
+      {
+        "area": 1760,
+        "price": 185000,
+        "bed": 3,
+        "city": "Iron River",
+        "state": "Wisconsin"
+      },
+      {
+        "area": 1514,
+        "price": 340000,
+        "bed": 4,
+        "city": "Montrose",
+        "state": "Colorado"
+      },
+      {
+        "area": 3509,
+        "price": 436900,
+        "bed": 4,
+        "city": "Gerrardstown",
+        "state": "West Virginia"
+      },
+      {
+        "area": 700,
+        "price": 222000,
+        "bed": 1,
+        "city": "Richmond Hill",
+        "state": "New York"
+      },
+      {
+        "area": 1365,
+        "price": 189000,
+        "bed": 4,
+        "city": "Country Club Hills",
+        "state": "Illinois"
+      },
+      {
+        "area": 1270,
+        "price": 390000,
+        "bed": 2,
+        "city": "Dania Beach",
+        "state": "Florida"
+      },
+      {
+        "area": 2830,
+        "price": 519900,
+        "bed": 4,
+        "city": "Richmond Hill",
+        "state": "Georgia"
+      },
+      {
+        "area": 1067,
+        "price": 340000,
+        "bed": 1,
+        "city": "Portland",
+        "state": "Oregon"
+      },
+      {
+        "area": 4220,
+        "price": 760000,
+        "bed": 4,
+        "city": "Tomball",
+        "state": "Texas"
+      },
+      {
+        "area": 1760,
+        "price": 24900,
+        "bed": 3,
+        "city": "Lometa",
+        "state": "Texas"
+      },
+      {
+        "area": 1989,
+        "price": 278000,
+        "bed": 3,
+        "city": "East Point",
+        "state": "Georgia"
+      },
+      {
+        "area": 5574,
+        "price": 2175000,
+        "bed": 5,
+        "city": "Hunters Creek Village",
+        "state": "Texas"
+      },
+      {
+        "area": 1760,
+        "price": 30000,
+        "bed": 3,
+        "city": "Conway",
+        "state": "Arkansas"
+      },
+      {
+        "area": 1760,
+        "price": 19000,
+        "bed": 3,
+        "city": "Walterboro",
+        "state": "South Carolina"
+      },
+      {
+        "area": 990,
+        "price": 165777,
+        "bed": 3,
+        "city": "Haines City",
+        "state": "Florida"
+      },
+      {
+        "area": 1760,
+        "price": 169900,
+        "bed": 3,
+        "city": "Orwell",
+        "state": "Ohio"
+      },
+      {
+        "area": 3218,
+        "price": 3125000,
+        "bed": 4,
+        "city": "Topanga",
+        "state": "California"
+      },
+      {
+        "area": 1680,
+        "price": 266480,
+        "bed": 4,
+        "city": "Norton",
+        "state": "Ohio"
+      },
+      {
+        "area": 1760,
+        "price": 53500,
+        "bed": 3,
+        "city": "Glen Spey",
+        "state": "New York"
+      },
+      {
+        "area": 1346,
+        "price": 249900,
+        "bed": 3,
+        "city": "Sioux Falls",
+        "state": "South Dakota"
+      },
+      {
+        "area": 2192,
+        "price": 585000,
+        "bed": 3,
+        "city": "San Antonio",
+        "state": "Texas"
+      },
+      {
+        "area": 4688,
+        "price": 359900,
+        "bed": 3,
+        "city": "Maple Park",
+        "state": "Illinois"
+      },
+      {
+        "area": 710,
+        "price": 519000,
+        "bed": 1,
+        "city": "Washington",
+        "state": "District of Columbia"
+      },
+      {
+        "area": 1488,
+        "price": 179900,
+        "bed": 4,
+        "city": "Cameron",
+        "state": "Wisconsin"
+      },
+      {
+        "area": 1760,
+        "price": 24900,
+        "bed": 3,
+        "city": "Minier",
+        "state": "Illinois"
+      },
+      {
+        "area": 2585,
+        "price": 429900,
+        "bed": 3,
+        "city": "Sun Prairie",
+        "state": "Wisconsin"
+      },
+      {
+        "area": 2329,
+        "price": 899900,
+        "bed": 4,
+        "city": "Bonsall",
+        "state": "California"
+      },
+      {
+        "area": 1536,
+        "price": 299900,
+        "bed": 2,
+        "city": "East Longmeadow",
+        "state": "Massachusetts"
+      },
+      {
+        "area": 1247,
+        "price": 234000,
+        "bed": 3,
+        "city": "Greenfield",
+        "state": "Wisconsin"
+      },
+      {
+        "area": 1760,
+        "price": 139982,
+        "bed": 3,
+        "city": "Grant Valkaria",
+        "state": "Florida"
+      },
+      {
+        "area": 956,
+        "price": 185000,
+        "bed": 3,
+        "city": "Philadelphia",
+        "state": "Pennsylvania"
+      },
+      {
+        "area": 3344,
+        "price": 615000,
+        "bed": 4,
+        "city": "Aiken",
+        "state": "South Carolina"
+      },
+      {
+        "area": 1914,
+        "price": 255000,
+        "bed": 3,
+        "city": "Yukon",
+        "state": "Oklahoma"
+      },
+      {
+        "area": 768,
+        "price": 133000,
+        "bed": 2,
+        "city": "Jackson",
+        "state": "Wisconsin"
+      },
+      {
+        "area": 2398,
+        "price": 649000,
+        "bed": 4,
+        "city": "Carmichael",
+        "state": "California"
+      },
+      {
+        "area": 2038,
+        "price": 245200,
+        "bed": 4,
+        "city": "Sumter",
+        "state": "South Carolina"
+      },
+      {
+        "area": 1376,
+        "price": 345000,
+        "bed": 3,
+        "city": "Orlando",
+        "state": "Florida"
+      },
+      {
+        "area": 1840,
+        "price": 625000,
+        "bed": 3,
+        "city": "Auburn",
+        "state": "California"
+      },
+      {
+        "area": 1913,
+        "price": 219000,
+        "bed": 3,
+        "city": "East Amherst",
+        "state": "New York"
+      },
+      {
+        "area": 1040,
+        "price": 115000,
+        "bed": 3,
+        "city": "Prestonsburg",
+        "state": "Kentucky"
+      },
+      {
+        "area": 1435,
+        "price": 169000,
+        "bed": 3,
+        "city": "Yuma",
+        "state": "Arizona"
+      },
+      {
+        "area": 2544,
+        "price": 274000,
+        "bed": 3,
+        "city": "Pottstown",
+        "state": "Pennsylvania"
+      },
+      {
+        "area": 1760,
+        "price": 179900,
+        "bed": 4,
+        "city": "Alger",
+        "state": "Michigan"
+      },
+      {
+        "area": 1440,
+        "price": 275000,
+        "bed": 3,
+        "city": "Charlestown",
+        "state": "Indiana"
+      },
+      {
+        "area": 2211,
+        "price": 819000,
+        "bed": 4,
+        "city": "Cape Coral",
+        "state": "Florida"
+      },
+      {
+        "area": 1957,
+        "price": 554900,
+        "bed": 3,
+        "city": "Fallon",
+        "state": "Nevada"
+      },
+      {
+        "area": 3104,
+        "price": 550000,
+        "bed": 5,
+        "city": "Spokane",
+        "state": "Washington"
+      },
+      {
+        "area": 2394,
+        "price": 239900,
+        "bed": 3,
+        "city": "Fairbury",
+        "state": "Illinois"
+      },
+      {
+        "area": 2494,
+        "price": 570000,
+        "bed": 4,
+        "city": "Leesburg",
+        "state": "Virginia"
+      },
+      {
+        "area": 2134,
+        "price": 425000,
+        "bed": 4,
+        "city": "Milton",
+        "state": "Florida"
+      },
+      {
+        "area": 1999,
+        "price": 125000,
+        "bed": 3,
+        "city": "Glenns Ferry",
+        "state": "Idaho"
+      },
+      {
+        "area": 1188,
+        "price": 145000,
+        "bed": 3,
+        "city": "Beverly",
+        "state": "New Jersey"
+      },
+      {
+        "area": 4800,
+        "price": 490000,
+        "bed": 5,
+        "city": "Lucedale",
+        "state": "Mississippi"
+      },
+      {
+        "area": 1464,
+        "price": 235000,
+        "bed": 4,
+        "city": "Brookshire",
+        "state": "Texas"
+      },
+      {
+        "area": 1408,
+        "price": 129900,
+        "bed": 3,
+        "city": "Petersburg",
+        "state": "Virginia"
+      },
+      {
+        "area": 2614,
+        "price": 420000,
+        "bed": 4,
+        "city": "Lilburn",
+        "state": "Georgia"
+      },
+      {
+        "area": 1650,
+        "price": 395000,
+        "bed": 3,
+        "city": "Wayne",
+        "state": "Pennsylvania"
+      },
+      {
+        "area": 1425,
+        "price": 250000,
+        "bed": 3,
+        "city": "Jacksonville",
+        "state": "Florida"
+      },
+      {
+        "area": 1760,
+        "price": 10000,
+        "bed": 3,
+        "city": "Newport",
+        "state": "Oregon"
+      },
+      {
+        "area": 1760,
+        "price": 50000,
+        "bed": 3,
+        "city": "Big Bear City",
+        "state": "California"
+      },
+      {
+        "area": 3941,
+        "price": 1430000,
+        "bed": 3,
+        "city": "Boise",
+        "state": "Idaho"
+      },
+      {
+        "area": 1760,
+        "price": 29900,
+        "bed": 3,
+        "city": "Homer",
+        "state": "Georgia"
+      },
+      {
+        "area": 2256,
+        "price": 559000,
+        "bed": 5,
+        "city": "Lakewood",
+        "state": "New Jersey"
+      },
+      {
+        "area": 940,
+        "price": 309000,
+        "bed": 2,
+        "city": "Twain Harte",
+        "state": "California"
+      },
+      {
+        "area": 1760,
+        "price": 24900,
+        "bed": 3,
+        "city": "Galena",
+        "state": "Illinois"
+      },
+      {
+        "area": 3072,
+        "price": 3315000,
+        "bed": 5,
+        "city": "Lebanon",
+        "state": "Tennessee"
+      },
+      {
+        "area": 1101,
+        "price": 49680,
+        "bed": 3,
+        "city": "Cresco",
+        "state": "Iowa"
+      },
+      {
+        "area": 1169,
+        "price": 310000,
+        "bed": 2,
+        "city": "Dallas",
+        "state": "Texas"
+      },
+      {
+        "area": 1380,
+        "price": 628000,
+        "bed": 3,
+        "city": "Glendora",
+        "state": "California"
+      },
+      {
+        "area": 1358,
+        "price": 529000,
+        "bed": 3,
+        "city": "Sacramento",
+        "state": "California"
+      },
+      {
+        "area": 1867,
+        "price": 504990,
+        "bed": 3,
+        "city": "Lancaster",
+        "state": "California"
+      },
+      {
+        "area": 816,
+        "price": 64900,
+        "bed": 3,
+        "city": "Warren",
+        "state": "Ohio"
+      },
+      {
+        "area": 1568,
+        "price": 114900,
+        "bed": 3,
+        "city": "Mart",
+        "state": "Texas"
+      },
+      {
+        "area": 1760,
+        "price": 95000,
+        "bed": 3,
+        "city": "Clarkesville",
+        "state": "Georgia"
+      },
+      {
+        "area": 1760,
+        "price": 249900,
+        "bed": 3,
+        "city": "Phoenix",
+        "state": "Arizona"
+      },
+      {
+        "area": 1380,
+        "price": 264500,
+        "bed": 2,
+        "city": "Lexington",
+        "state": "Kentucky"
+      },
+      {
+        "area": 1760,
+        "price": 91500,
+        "bed": 3,
+        "city": "Thayer",
+        "state": "Missouri"
+      },
+      {
+        "area": 2146,
+        "price": 314900,
+        "bed": 4,
+        "city": "Billings",
+        "state": "Montana"
+      },
+      {
+        "area": 2440,
+        "price": 189900,
+        "bed": 4,
+        "city": "York",
+        "state": "Pennsylvania"
+      },
+      {
+        "area": 1760,
+        "price": 25000,
+        "bed": 3,
+        "city": "Chicago",
+        "state": "Illinois"
+      },
+      {
+        "area": 900,
+        "price": 89990,
+        "bed": 2,
+        "city": "Benton Harbor",
+        "state": "Michigan"
+      },
+      {
+        "area": 1680,
+        "price": 995000,
+        "bed": 3,
+        "city": "San Leandro",
+        "state": "California"
+      },
+      {
+        "area": 1460,
+        "price": 174900,
+        "bed": 3,
+        "city": "Lincoln",
+        "state": "Nebraska"
+      },
+      {
+        "area": 2016,
+        "price": 339900,
+        "bed": 3,
+        "city": "Orlando",
+        "state": "Florida"
+      },
+      {
+        "area": 1652,
+        "price": 444900,
+        "bed": 3,
+        "city": "Apple Valley",
+        "state": "California"
+      },
+      {
+        "area": 4984,
+        "price": 849900,
+        "bed": 4,
+        "city": "Berlin",
+        "state": "Maryland"
+      },
+      {
+        "area": 1361,
+        "price": 154000,
+        "bed": 3,
+        "city": "Sand Springs",
+        "state": "Oklahoma"
+      },
+      {
+        "area": 2416,
+        "price": 494777,
+        "bed": 4,
+        "city": "Victoria",
+        "state": "Texas"
+      },
+      {
+        "area": 1760,
+        "price": 223100,
+        "bed": 3,
+        "city": "Greer",
+        "state": "South Carolina"
+      },
+      {
+        "area": 1760,
+        "price": 365000,
+        "bed": 2,
+        "city": "Pittsburgh",
+        "state": "Pennsylvania"
+      },
+      {
+        "area": 850,
+        "price": 214900,
+        "bed": 1,
+        "city": "Alexandria",
+        "state": "Virginia"
+      },
+      {
+        "area": 1393,
+        "price": 236000,
+        "bed": 3,
+        "city": "Winter Haven",
+        "state": "Florida"
+      },
+      {
+        "area": 1760,
+        "price": 115900,
+        "bed": 8,
+        "city": "Thomasville",
+        "state": "North Carolina"
+      },
+      {
+        "area": 1386,
+        "price": 1299000,
+        "bed": 2,
+        "city": "Miami",
+        "state": "Florida"
+      },
+      {
+        "area": 1960,
+        "price": 75000,
+        "bed": 3,
+        "city": "Greenville",
+        "state": "Mississippi"
+      },
+      {
+        "area": 2373,
+        "price": 499900,
+        "bed": 4,
+        "city": "Van Alstyne",
+        "state": "Texas"
+      },
+      {
+        "area": 1824,
+        "price": 269900,
+        "bed": 4,
+        "city": "Franklinville",
+        "state": "New Jersey"
+      },
+      {
+        "area": 2472,
+        "price": 486552,
+        "bed": 5,
+        "city": "Magnolia",
+        "state": "Texas"
+      },
+      {
+        "area": 1760,
+        "price": 489900,
+        "bed": 3,
+        "city": "Villa Rica",
+        "state": "Georgia"
+      },
+      {
+        "area": 2118,
+        "price": 1599000,
+        "bed": 3,
+        "city": "San Jose",
+        "state": "California"
+      },
+      {
+        "area": 753,
+        "price": 350000,
+        "bed": 1,
+        "city": "McLean",
+        "state": "Virginia"
+      },
+      {
+        "area": 4500,
+        "price": 3799000,
+        "bed": 5,
+        "city": "Rincon",
+        "state": "Puerto Rico"
+      },
+      {
+        "area": 1966,
+        "price": 289000,
+        "bed": 3,
+        "city": "Kemah",
+        "state": "Texas"
+      },
+      {
+        "area": 1188,
+        "price": 419999,
+        "bed": 3,
+        "city": "Puyallup",
+        "state": "Washington"
+      },
+      {
+        "area": 1972,
+        "price": 325000,
+        "bed": 3,
+        "city": "North Garden",
+        "state": "Virginia"
+      },
+      {
+        "area": 1449,
+        "price": 420000,
+        "bed": 2,
+        "city": "Surprise",
+        "state": "Arizona"
+      },
+      {
+        "area": 1760,
+        "price": 39500,
+        "bed": 3,
+        "city": "Ocean Isle Beach",
+        "state": "North Carolina"
+      },
+      {
+        "area": 1260,
+        "price": 345000,
+        "bed": 3,
+        "city": "Rio Grande",
+        "state": "New Jersey"
+      },
+      {
+        "area": 2086,
+        "price": 249000,
+        "bed": 5,
+        "city": "Carriere",
+        "state": "Mississippi"
+      },
+      {
+        "area": 1313,
+        "price": 285000,
+        "bed": 3,
+        "city": "Tucson",
+        "state": "Arizona"
+      },
+      {
+        "area": 2975,
+        "price": 554900,
+        "bed": 3,
+        "city": "Lakeville",
+        "state": "Minnesota"
+      },
+      {
+        "area": 784,
+        "price": 175000,
+        "bed": 2,
+        "city": "Bakersfield",
+        "state": "California"
+      },
+      {
+        "area": 4067,
+        "price": 775000,
+        "bed": 5,
+        "city": "Midland",
+        "state": "Texas"
+      }
+    ],
+    "averageByBedrooms": [
+      {
+        "bed": "1",
+        "averagePrice": 408116
+      },
+      {
+        "bed": "2",
+        "averagePrice": 384505
+      },
+      {
+        "bed": "3",
+        "averagePrice": 360645
+      },
+      {
+        "bed": "4",
+        "averagePrice": 593521
+      },
+      {
+        "bed": "5",
+        "averagePrice": 782919
+      },
+      {
+        "bed": "6",
+        "averagePrice": 837688
+      },
+      {
+        "bed": "7",
+        "averagePrice": 917515
+      },
+      {
+        "bed": "8",
+        "averagePrice": 817811
+      }
+    ]
+  },
+  "featureImportance": [
+    {
+      "name": "bathrooms",
+      "weight": 0.3484040913546447,
+      "impact": 0.3484040913546447
+    },
+    {
+      "name": "state: California",
+      "weight": 0.24421784517993336,
+      "impact": 0.24421784517993336
+    },
+    {
+      "name": "house size (sq ft)",
+      "weight": 0.17240831568133075,
+      "impact": 0.17240831568133075
+    },
+    {
+      "name": "state: Washington",
+      "weight": 0.10015864456853066,
+      "impact": 0.10015864456853066
+    },
+    {
+      "name": "city: Lehigh Acres",
+      "weight": -0.09966531266275278,
+      "impact": 0.09966531266275278
+    },
+    {
+      "name": "city: New York City",
+      "weight": 0.09190454127944571,
+      "impact": 0.09190454127944571
+    },
+    {
+      "name": "city: Port Charlotte",
+      "weight": -0.07794859464554843,
+      "impact": 0.07794859464554843
+    },
+    {
+      "name": "state: New York",
+      "weight": 0.07396728442222,
+      "impact": 0.07396728442222
+    },
+    {
+      "name": "status: ready_to_build",
+      "weight": 0.07032716461793899,
+      "impact": 0.07032716461793899
+    },
+    {
+      "name": "state: New Jersey",
+      "weight": 0.06699737955536281,
+      "impact": 0.06699737955536281
+    },
+    {
+      "name": "lot size (log acres)",
+      "weight": 0.06699409098249044,
+      "impact": 0.06699409098249044
+    },
+    {
+      "name": "state: North Carolina",
+      "weight": -0.061603119815110255,
+      "impact": 0.061603119815110255
+    }
+  ]
+}
